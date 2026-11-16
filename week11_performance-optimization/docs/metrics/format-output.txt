@@ -1,0 +1,2 @@
+$ dart format --output=none --set-exit-if-changed .
+Formatted 37 files (0 changed) in 0.52 seconds.

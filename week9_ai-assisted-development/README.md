@@ -14,7 +14,7 @@ mentah.
 | Project yang dilanjutkan | `week5_local_storage_offline_first` |
 | Branch kerja | `main` (laporan + fitur) |
 | Versi Flutter | 3.47.2 (stable) / Dart 3.13.2 |
-| Folder laporan | `09-week-9-ai-assisted-development/` |
+| Folder laporan | `week9_ai-assisted-development/` |
 
 ---
 
@@ -455,7 +455,7 @@ jelas.
 ## 11. Struktur folder laporan
 
 ```
-09-week-9-ai-assisted-development/
+week9_ai-assisted-development/
 ├── README.md                          # laporan ini
 ├── docs/
 │   └── ai-log.md                      # prompt, output awal, halusinasi,

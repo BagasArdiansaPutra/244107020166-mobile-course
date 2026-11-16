@@ -1,0 +1,23 @@
+$ flutter test
+00:00 +0: loading D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/ai_config_test.dart
+00:00 +0: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/ai_config_test.dart: looksLikeApiKey menerima kunci yang panjangnya wajar tanpa spasi
+00:00 +1: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/ai_config_test.dart: looksLikeApiKey menolak kunci pendek
+00:00 +2: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/ai_config_test.dart: looksLikeApiKey menolak kunci yang mengandung spasi
+00:00 +3: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/ai_config_test.dart: looksLikeApiKey mengabaikan spasi di awal dan akhir
+00:00 +4: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/api_key_store_test.dart: InMemoryApiKeyStore menyimpan, membaca, dan menghapus nilai
+00:00 +5: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/api_key_store_test.dart: ApiKeyNotifier build membaca nilai awal dari store
+00:01 +6: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/routes_test.dart: aiGuardRedirect mengizinkan semua rute saat API key tersedia
+00:01 +7: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/api_key_store_test.dart: ApiKeyNotifier save menolak kunci yang terlalu pendek
+00:01 +8: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/api_key_store_test.dart: ApiKeyNotifier save menolak kunci yang terlalu pendek
+00:01 +9: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/routes_test.dart: aiGuardRedirect Home dan Pengaturan tetap bisa dibuka tanpa API key
+00:01 +10: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/api_key_store_test.dart: ApiKeyNotifier save menyimpan kunci valid lalu clear menghapusnya
+00:01 +11: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/chat_notifier_test.dart: ChatNotifier mengirim pesan lalu menyimpan balasan model
+00:01 +12: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/chat_notifier_test.dart: ChatNotifier mengirim riwayat sebelumnya sebagai konteks
+00:01 +13: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/chat_notifier_test.dart: ChatNotifier mencatat pesan error tanpa menghapus pesan pengguna
+00:01 +14: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/chat_notifier_test.dart: ChatNotifier memberi pesan jelas saat API key belum diisi
+00:01 +15: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/chat_notifier_test.dart: ChatNotifier clear mengosongkan riwayat
+00:03 +16: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/widget_test.dart: Home menampilkan empat fitur dan banner tanpa API key
+00:08 +17: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/widget_test.dart: Home tidak menampilkan banner saat API key tersimpan
+00:08 +18: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/widget_test.dart: Fitur AI tanpa API key dialihkan ke Pengaturan
+00:10 +19: D:/pemmob/244107020166-mobile-course/week10-ai-feature-integration/test/widget_test.dart: Pengaturan dapat menyimpan API key
+00:11 +20: All tests passed!

@@ -16,7 +16,9 @@ jobs:
         project:
           - week5_local_storage_offline_first
           - week6_authentication_security_fcm
-          - week_7_clean_architecture
+          - week7_clean_architecture
+          - week10-ai-feature-integration
+          - 11-week-11-performance-optimization
     defaults:
       run:
         working-directory: ${{ matrix.project }}

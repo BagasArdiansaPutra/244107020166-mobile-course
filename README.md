@@ -10,7 +10,7 @@ diaudit dan setiap project dapat dijalankan/diuji secara terpisah.
 | NIM | 244107020166 |
 | Kelas | TI-3D |
 | Flutter | 3.47.2 (stable) / Dart 3.13.2 |
-| Branch kerja | `main` (laporan + fitur Week 8–9) |
+| Branch kerja | `main` (laporan + fitur Week 8–11) |
 
 ## Daftar project
 
@@ -22,9 +22,11 @@ diaudit dan setiap project dapat dijalankan/diuji secara terpisah.
 | 4 | `week4_api` | Konsumsi REST API, pagination, detail |
 | 5 | `week5_local_storage_offline_first` | SQLite, dirty flag, sync, cache-first, `shared_preferences` |
 | 6 | `week6_authentication_security_fcm` | Login + token aman, refresh 401, deep link, FCM |
-| 7 | `week_7_clean_architecture` | Refactor feature-first (`presentation → domain ← data`) |
+| 7 | `week7_clean_architecture` | Refactor feature-first (`presentation → domain ← data`) |
 | 8 | `week8_mid-project-review` | Hygiene branch/commit, PR, peer review, static analysis |
-| 9 | `09-week-9-ai-assisted-development` | AI-assisted search notes + verifikasi halusinasi AI |
+| 9 | `week9_ai-assisted-development` | AI-assisted search notes + verifikasi halusinasi AI |
+| 10 | `week10-ai-feature-integration` | Integrasi Gemini: chat, OCR vision, speech-to-text, API key aman |
+| 11 | `11-week-11-performance-optimization` | Profiling + optimasi performa `campus_notify` |
 
 ## Laporan Minggu 8 — Mid Project Review
 
@@ -54,7 +56,7 @@ Cakupannya:
 
 ## Laporan Minggu 9 — AI-Assisted Development
 
-Laporan lengkap: **[`09-week-9-ai-assisted-development/README.md`](09-week-9-ai-assisted-development/README.md)**.
+Laporan lengkap: **[`week9_ai-assisted-development/README.md`](week9_ai-assisted-development/README.md)**.
 
 Fitur: **pencarian judul catatan + empty state** di
 `week5_local_storage_offline_first`, dikerjakan dengan bantuan AI lalu
@@ -73,11 +75,55 @@ diverifikasi ketat.
 
 | Daftar + cari | Hasil | Empty state |
 |---|---|---|
-| ![Daftar](09-week-9-ai-assisted-development/screenshots/01-search-list.png) | ![Hasil](09-week-9-ai-assisted-development/screenshots/02-search-hasil.png) | ![Empty](09-week-9-ai-assisted-development/screenshots/03-search-empty.png) |
+| ![Daftar](week9_ai-assisted-development/screenshots/01-search-list.png) | ![Hasil](week9_ai-assisted-development/screenshots/02-search-hasil.png) | ![Empty](week9_ai-assisted-development/screenshots/03-search-empty.png) |
 
 Bukti mesin (`week5_local_storage_offline_first`): `flutter analyze` →
 No issues found! · `dart format` → 26 files (0 changed) · `flutter test` →
 **20** test hijau.
+
+## Laporan Minggu 10 — AI Feature Integration
+
+Laporan lengkap: **[`week10-ai-feature-integration/README.md`](week10-ai-feature-integration/README.md)**.
+
+Empat fitur AI memakai **Google Gemini** (`gemini-2.5-flash`):
+
+1. **Chat** — riwayat percakapan dikirim ulang sebagai konteks.
+2. **OCR gambar** — `image_picker` → Gemini vision → teks + tombol salin.
+3. **Speech to text** — `speech_to_text` di perangkat → ringkasan Gemini.
+4. **Pengaturan** — API key di `flutter_secure_storage` (bukan di kode),
+   guard rute mengarahkan ke sini selama kunci belum ada.
+
+| Home | Chat | Speech (ringkasan) |
+|---|---|---|
+| ![Home](week10-ai-feature-integration/screenshots/01-home.png) | ![Chat](week10-ai-feature-integration/screenshots/05-chat-percakapan.png) | ![Speech](week10-ai-feature-integration/screenshots/06-speech-ringkasan.png) |
+
+Bukti mesin (`week10-ai-feature-integration`): `flutter analyze` →
+No issues found! · `dart format` → 24 files (0 changed) · `flutter test` →
+**20** test hijau.
+
+## Laporan Minggu 11 — Optimasi Performa
+
+Laporan lengkap: **[`11-week-11-performance-optimization/README.md`](11-week-11-performance-optimization/README.md)**.
+
+Project `campus_notify` (Minggu 7) diprofile lalu dioptimalkan. Angka diambil
+dari `docs/metrics/*.json` dan grafik dirender ulang dari file yang sama.
+
+| Metrik | Before | After | Perubahan |
+|---|---:|---:|---:|
+| Rata-rata build | 403,51 ms | **2,50 ms** | **-99,4%** |
+| Rata-rata raster | 45,72 ms | **0,87 ms** | **-98,1%** |
+| Frame jank | 34 / 45 (75,6%) | **0 / 319 (0%)** | **-34 frame** |
+| Request (skenario) | 6 | **2** | -66,7% |
+| Heap sesudah 5x navigasi | 375,1 MB | **20,2 MB** | **-94,6%** |
+| Pertumbuhan heap | +233,9 MB | **+0,7 MB** | leak teratasi |
+
+| Baseline frame timeline | After frame timeline |
+|---|---|
+| ![Before profile](11-week-11-performance-optimization/screenshots/before-profile.png) | ![After profile](11-week-11-performance-optimization/screenshots/after-profile.png) |
+
+Bukti mesin (`11-week-11-performance-optimization`): `flutter analyze` →
+No issues found! · `dart format` → 37 files (0 changed) · `flutter test` →
+**29** test hijau.
 
 ## Cara menjalankan
 

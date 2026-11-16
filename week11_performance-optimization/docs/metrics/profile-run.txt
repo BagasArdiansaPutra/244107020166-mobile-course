@@ -1,0 +1,61 @@
+$ flutter build web --profile -t lib/main_perf.dart
+    --dart-define=PERF_LABEL=before --dart-define=PERF_BASELINE=true
+    --dart-define=PERF_AUTORUN=true
+Compiling lib/main_perf.dart for the Web... Built build\web
+$ python -m http.server 8080 --bind 127.0.0.1 --directory build/web
+$ node tool/capture_profile.js before
+[console:log] PERF_BOOT label=before
+# (log console baseline tidak diarsipkan; angka tersimpan di before-metrics.json)
+# before-metrics.json: cold_start 25 frame / avg build 565.38 ms
+# before-metrics.json: steady 45 frame / avg build 403.51 ms / jank 34 (33 merah, 1 kuning)
+# before-metrics.json: requests 3, total_requests 6
+
+================================================================
+
+$ flutter build web --profile -t lib/main_perf.dart
+    --dart-define=PERF_LABEL=after --dart-define=PERF_AUTORUN=true
+Compiling lib/main_perf.dart for the Web... Built build\web
+$ node tool/capture_profile.js after
+# --- capture-after.log ---
+[console:log] PERF_READY_LIST requests=1
+[console:log] cold_start frames=53 avg_build=14.36 ms jank=11
+[console:log] PERF_WARMUP_DONE requests=1
+[console:log] steady_state frames=164 avg_build=6.9 ms avg_raster=1.82 ms jank=6 red=0 requests=1/2
+[console:log] PERF_MEMORY_AFTER_NAV requests=2
+[console:log] PERF_SCENARIO_DONE
+
+# --- capture-after-screenshot.log ---
+[console:log] PERF_READY_LIST requests=1
+[console:log] cold_start frames=235 avg_build=2.4 ms jank=4
+[console:log] PERF_WARMUP_DONE requests=1
+[console:log] steady_state frames=319 avg_build=2.5 ms avg_raster=0.87 ms jank=0 red=0 requests=1/2
+[console:log] PERF_MEMORY_AFTER_NAV requests=2
+[console:log] PERF_SCENARIO_DONE
+
+# --- capture-after-run1.log ---
+[console:log] PERF_READY_LIST requests=1
+[console:log] cold_start frames=230 avg_build=3.14 ms jank=8
+[console:log] PERF_WARMUP_DONE requests=1
+[console:log] steady_state frames=317 avg_build=3.73 ms avg_raster=1.18 ms jank=4 red=0 requests=1/2
+[console:log] PERF_MEMORY_AFTER_NAV requests=2
+[console:log] PERF_SCENARIO_DONE
+
+# --- capture-after-run2.log ---
+[console:log] PERF_READY_LIST requests=1
+[console:log] cold_start frames=239 avg_build=2.52 ms jank=4
+[console:log] PERF_WARMUP_DONE requests=1
+[console:log] steady_state frames=320 avg_build=2.9 ms avg_raster=0.96 ms jank=0 red=0 requests=1/2
+[console:log] PERF_MEMORY_AFTER_NAV requests=2
+[console:log] PERF_SCENARIO_DONE
+
+# --- capture-after-run3.log ---
+[console:log] PERF_READY_LIST requests=1
+[console:log] cold_start frames=243 avg_build=2.4 ms jank=4
+[console:log] PERF_WARMUP_DONE requests=1
+[console:log] steady_state frames=313 avg_build=3.04 ms avg_raster=0.99 ms jank=0 red=0 requests=1/2
+[console:log] PERF_MEMORY_AFTER_NAV requests=2
+[console:log] PERF_SCENARIO_DONE
+
+[saved] docs/metrics/before-metrics.json
+[saved] docs/metrics/after-metrics.json
+

@@ -1,0 +1,4630 @@
+{
+  "label": "after",
+  "screenshots": [
+    "after-app.png",
+    "after-scrolled.png",
+    "after-detail.png",
+    "after-after-scenario.png"
+  ],
+  "metrics": {
+    "beforeScroll": {
+      "Timestamp": 339473.278232,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 3,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 48,
+      "LayoutCount": 6,
+      "RecalcStyleCount": 9,
+      "LayoutDuration": 0.01732,
+      "RecalcStyleDuration": 0.001494,
+      "DevToolsCommandDuration": 0.000018,
+      "ScriptDuration": 1.499571,
+      "V8CompileDuration": 0.000112,
+      "TaskDuration": 1.703977,
+      "TaskOtherDuration": 0.185462,
+      "ThreadTime": 1.549964,
+      "ProcessTime": 3.1974,
+      "JSHeapUsedSize": 17935664,
+      "JSHeapTotalSize": 32886784,
+      "FirstMeaningfulPaint": 339471.094484,
+      "DomContentLoaded": 339469.799765,
+      "NavigationStart": 339469.734138
+    },
+    "detail": {
+      "Timestamp": 339480.183661,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 54,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 910,
+      "LayoutCount": 6,
+      "RecalcStyleCount": 9,
+      "LayoutDuration": 0.01732,
+      "RecalcStyleDuration": 0.001494,
+      "DevToolsCommandDuration": 0.006518,
+      "ScriptDuration": 3.609934,
+      "V8CompileDuration": 0.000112,
+      "TaskDuration": 4.093125,
+      "TaskOtherDuration": 0.457747,
+      "ThreadTime": 3.527449,
+      "ProcessTime": 7.653911,
+      "JSHeapUsedSize": 28222928,
+      "JSHeapTotalSize": 49139712,
+      "FirstMeaningfulPaint": 339471.094484,
+      "DomContentLoaded": 339469.799765,
+      "NavigationStart": 339469.734138
+    },
+    "memoryBeforeNav": {
+      "Timestamp": 339483.473548,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 4,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 461,
+      "LayoutCount": 6,
+      "RecalcStyleCount": 9,
+      "LayoutDuration": 0.01732,
+      "RecalcStyleDuration": 0.001494,
+      "DevToolsCommandDuration": 0.006694,
+      "ScriptDuration": 4.449086,
+      "V8CompileDuration": 0.000112,
+      "TaskDuration": 5.082163,
+      "TaskOtherDuration": 0.607457,
+      "ThreadTime": 4.465818,
+      "ProcessTime": 9.10888,
+      "JSHeapUsedSize": 20313056,
+      "JSHeapTotalSize": 22949888,
+      "FirstMeaningfulPaint": 339471.094484,
+      "DomContentLoaded": 339469.799765,
+      "NavigationStart": 339469.734138
+    },
+    "memoryAfterNav": {
+      "Timestamp": 339491.842355,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 3,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 702,
+      "LayoutCount": 6,
+      "RecalcStyleCount": 9,
+      "LayoutDuration": 0.01732,
+      "RecalcStyleDuration": 0.001494,
+      "DevToolsCommandDuration": 0.006854,
+      "ScriptDuration": 5.643026,
+      "V8CompileDuration": 0.000112,
+      "TaskDuration": 6.531181,
+      "TaskOtherDuration": 0.862375,
+      "ThreadTime": 5.604546,
+      "ProcessTime": 11.021578,
+      "JSHeapUsedSize": 20978052,
+      "JSHeapTotalSize": 23736320,
+      "FirstMeaningfulPaint": 339471.094484,
+      "DomContentLoaded": 339469.799765,
+      "NavigationStart": 339469.734138
+    }
+  },
+  "coldStart": {
+    "frame_count": 230,
+    "avg_build_ms": 3.14,
+    "avg_raster_ms": 2.39,
+    "avg_total_ms": 6.31,
+    "p90_build_ms": 4.3,
+    "p90_raster_ms": 2.4,
+    "max_build_ms": 93.1,
+    "max_raster_ms": 90.1,
+    "jank_frames": 8,
+    "yellow_frames": 4,
+    "red_frames": 4,
+    "samples": [
+      {
+        "build": 4.9,
+        "raster": 90.1,
+        "total": 116.1
+      },
+      {
+        "build": 93.1,
+        "raster": 25.3,
+        "total": 121
+      },
+      {
+        "build": 17.6,
+        "raster": 1.2,
+        "total": 19.6
+      },
+      {
+        "build": 3,
+        "raster": 1.1,
+        "total": 4.7
+      },
+      {
+        "build": 2.5,
+        "raster": 1.2,
+        "total": 4.4
+      },
+      {
+        "build": 2,
+        "raster": 1.9,
+        "total": 4.8
+      },
+      {
+        "build": 2.7,
+        "raster": 1.2,
+        "total": 4.7
+      },
+      {
+        "build": 2.7,
+        "raster": 1.5,
+        "total": 4.9
+      },
+      {
+        "build": 4.3,
+        "raster": 1.3,
+        "total": 6.5
+      },
+      {
+        "build": 3.1,
+        "raster": 1.8,
+        "total": 11.6
+      },
+      {
+        "build": 4.9,
+        "raster": 14.7,
+        "total": 20.5
+      },
+      {
+        "build": 3,
+        "raster": 1.3,
+        "total": 5
+      },
+      {
+        "build": 2.6,
+        "raster": 1.1,
+        "total": 5.6
+      },
+      {
+        "build": 2.3,
+        "raster": 1,
+        "total": 3.8
+      },
+      {
+        "build": 2.2,
+        "raster": 2.2,
+        "total": 5.2
+      },
+      {
+        "build": 2.2,
+        "raster": 1.5,
+        "total": 5.1
+      },
+      {
+        "build": 2.3,
+        "raster": 1.4,
+        "total": 4.2
+      },
+      {
+        "build": 2.5,
+        "raster": 1,
+        "total": 4.2
+      },
+      {
+        "build": 2.8,
+        "raster": 1.1,
+        "total": 4.5
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 4
+      },
+      {
+        "build": 2.2,
+        "raster": 1.2,
+        "total": 4
+      },
+      {
+        "build": 2,
+        "raster": 2.2,
+        "total": 5
+      },
+      {
+        "build": 1.8,
+        "raster": 1.6,
+        "total": 3.9
+      },
+      {
+        "build": 2.5,
+        "raster": 1.3,
+        "total": 4.3
+      },
+      {
+        "build": 1.5,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.4
+      },
+      {
+        "build": 2.2,
+        "raster": 1.1,
+        "total": 3.9
+      },
+      {
+        "build": 2.1,
+        "raster": 1.1,
+        "total": 3.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 2.2,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 1.7,
+        "raster": 1.3,
+        "total": 4.1
+      },
+      {
+        "build": 2.1,
+        "raster": 1.7,
+        "total": 4.3
+      },
+      {
+        "build": 1.3,
+        "raster": 1.8,
+        "total": 3.6
+      },
+      {
+        "build": 2.2,
+        "raster": 1.1,
+        "total": 4
+      },
+      {
+        "build": 2.5,
+        "raster": 1.1,
+        "total": 4.1
+      },
+      {
+        "build": 2.1,
+        "raster": 1.2,
+        "total": 3.7
+      },
+      {
+        "build": 1.9,
+        "raster": 1.4,
+        "total": 4.1
+      },
+      {
+        "build": 2.1,
+        "raster": 1.5,
+        "total": 4.3
+      },
+      {
+        "build": 2,
+        "raster": 1.2,
+        "total": 3.7
+      },
+      {
+        "build": 1.6,
+        "raster": 1.6,
+        "total": 3.8
+      },
+      {
+        "build": 2.2,
+        "raster": 0.9,
+        "total": 3.6
+      },
+      {
+        "build": 1.9,
+        "raster": 1.1,
+        "total": 3.5
+      },
+      {
+        "build": 2,
+        "raster": 1.1,
+        "total": 3.8
+      },
+      {
+        "build": 2.4,
+        "raster": 1.1,
+        "total": 4.1
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 1.8,
+        "raster": 2,
+        "total": 4.3
+      },
+      {
+        "build": 1.8,
+        "raster": 1.3,
+        "total": 3.6
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 2,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.8
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.1
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 4.6,
+        "raster": 1.1,
+        "total": 6.1
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 3,
+        "raster": 1.9,
+        "total": 5.5
+      },
+      {
+        "build": 1.2,
+        "raster": 1.6,
+        "total": 3.1
+      },
+      {
+        "build": 1.8,
+        "raster": 1.1,
+        "total": 3.4
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.3,
+        "raster": 0.7,
+        "total": 2.4
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.1
+      },
+      {
+        "build": 1.4,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 1.5,
+        "raster": 1,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.8
+      },
+      {
+        "build": 1.3,
+        "raster": 0.7,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 0.7,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.9,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1.9,
+        "total": 3.9
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 1.9,
+        "raster": 0.8,
+        "total": 3.2
+      },
+      {
+        "build": 1.3,
+        "raster": 1,
+        "total": 3.1
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 1.4,
+        "raster": 0.8,
+        "total": 2.5
+      },
+      {
+        "build": 1.5,
+        "raster": 0.7,
+        "total": 2.7
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 2.5,
+        "raster": 1,
+        "total": 4
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.8
+      },
+      {
+        "build": 1.4,
+        "raster": 0.7,
+        "total": 2.5
+      },
+      {
+        "build": 1.3,
+        "raster": 1,
+        "total": 2.6
+      },
+      {
+        "build": 1.3,
+        "raster": 1,
+        "total": 2.7
+      },
+      {
+        "build": 1.4,
+        "raster": 0.7,
+        "total": 2.6
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.9,
+        "raster": 1.4,
+        "total": 3.9
+      },
+      {
+        "build": 2.2,
+        "raster": 2.4,
+        "total": 5.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 1.8,
+        "raster": 1.1,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.6,
+        "total": 2.5
+      },
+      {
+        "build": 1.3,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 1.3,
+        "raster": 0.6,
+        "total": 2.2
+      },
+      {
+        "build": 1.2,
+        "raster": 0.7,
+        "total": 2.4
+      },
+      {
+        "build": 1.1,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.7,
+        "total": 2.5
+      },
+      {
+        "build": 1.9,
+        "raster": 1.1,
+        "total": 3.5
+      },
+      {
+        "build": 1.9,
+        "raster": 1.5,
+        "total": 3.9
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.3
+      },
+      {
+        "build": 1.1,
+        "raster": 0.7,
+        "total": 2.2
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 1.3,
+        "raster": 0.7,
+        "total": 2.3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 2,
+        "raster": 1.1,
+        "total": 3.7
+      },
+      {
+        "build": 2,
+        "raster": 1.1,
+        "total": 3.6
+      },
+      {
+        "build": 1.4,
+        "raster": 0.7,
+        "total": 2.3
+      },
+      {
+        "build": 1.2,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 3.6,
+        "raster": 1,
+        "total": 4.9
+      },
+      {
+        "build": 1.4,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 2.1,
+        "raster": 1.2,
+        "total": 3.8
+      },
+      {
+        "build": 1.8,
+        "raster": 2,
+        "total": 4.3
+      },
+      {
+        "build": 1.6,
+        "raster": 1.4,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.9
+      },
+      {
+        "build": 1.7,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 1.7,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 1.4,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 2.5,
+        "raster": 0.8,
+        "total": 3.7
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 2.3,
+        "raster": 1.2,
+        "total": 4.2
+      },
+      {
+        "build": 1.5,
+        "raster": 1.7,
+        "total": 3.7
+      },
+      {
+        "build": 1.2,
+        "raster": 0.8,
+        "total": 2.3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.8,
+        "raster": 0.8,
+        "total": 3.4
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3.2
+      },
+      {
+        "build": 1.3,
+        "raster": 1.1,
+        "total": 2.9
+      },
+      {
+        "build": 3.1,
+        "raster": 1.4,
+        "total": 5.4
+      },
+      {
+        "build": 3.7,
+        "raster": 1.1,
+        "total": 5.5
+      },
+      {
+        "build": 2.5,
+        "raster": 1.7,
+        "total": 4.9
+      },
+      {
+        "build": 2,
+        "raster": 3.6,
+        "total": 6.1
+      },
+      {
+        "build": 1.9,
+        "raster": 2.9,
+        "total": 5.4
+      },
+      {
+        "build": 2.1,
+        "raster": 0.8,
+        "total": 3.5
+      },
+      {
+        "build": 1.3,
+        "raster": 1.1,
+        "total": 3
+      },
+      {
+        "build": 1.9,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.2
+      },
+      {
+        "build": 4.2,
+        "raster": 1.3,
+        "total": 5.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.4,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.2,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 2.1,
+        "raster": 1.3,
+        "total": 3.7
+      },
+      {
+        "build": 2.5,
+        "raster": 1,
+        "total": 4
+      },
+      {
+        "build": 7,
+        "raster": 1.9,
+        "total": 9.5
+      },
+      {
+        "build": 12.2,
+        "raster": 59.1,
+        "total": 72.3
+      },
+      {
+        "build": 14.9,
+        "raster": 2.3,
+        "total": 17.9
+      },
+      {
+        "build": 12.7,
+        "raster": 4.1,
+        "total": 20.7
+      },
+      {
+        "build": 13.5,
+        "raster": 4.5,
+        "total": 19.3
+      },
+      {
+        "build": 16.3,
+        "raster": 3.8,
+        "total": 21.1
+      },
+      {
+        "build": 17.5,
+        "raster": 2.9,
+        "total": 22
+      },
+      {
+        "build": 3.8,
+        "raster": 1.5,
+        "total": 13.2
+      },
+      {
+        "build": 2.6,
+        "raster": 1,
+        "total": 5.3
+      },
+      {
+        "build": 4.9,
+        "raster": 1.9,
+        "total": 7.4
+      },
+      {
+        "build": 1.7,
+        "raster": 1.5,
+        "total": 4.1
+      },
+      {
+        "build": 6.6,
+        "raster": 5.6,
+        "total": 13.3
+      },
+      {
+        "build": 3.4,
+        "raster": 1.2,
+        "total": 5.2
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.3
+      },
+      {
+        "build": 3.2,
+        "raster": 35.5,
+        "total": 39
+      },
+      {
+        "build": 2.3,
+        "raster": 1.2,
+        "total": 4
+      },
+      {
+        "build": 1.5,
+        "raster": 1.6,
+        "total": 4.3
+      },
+      {
+        "build": 2.3,
+        "raster": 7,
+        "total": 9.9
+      },
+      {
+        "build": 4.6,
+        "raster": 4.1,
+        "total": 11.7
+      },
+      {
+        "build": 3.9,
+        "raster": 1.3,
+        "total": 5.7
+      },
+      {
+        "build": 2.2,
+        "raster": 1.2,
+        "total": 4
+      },
+      {
+        "build": 7,
+        "raster": 2.6,
+        "total": 10.1
+      },
+      {
+        "build": 10.3,
+        "raster": 2.4,
+        "total": 14.1
+      },
+      {
+        "build": 2.2,
+        "raster": 5.1,
+        "total": 8.5
+      },
+      {
+        "build": 4.1,
+        "raster": 1.4,
+        "total": 7
+      },
+      {
+        "build": 2.1,
+        "raster": 2.1,
+        "total": 5.2
+      },
+      {
+        "build": 3.6,
+        "raster": 1.2,
+        "total": 5.7
+      },
+      {
+        "build": 2.3,
+        "raster": 1.7,
+        "total": 4.4
+      },
+      {
+        "build": 9.1,
+        "raster": 1.4,
+        "total": 11.6
+      },
+      {
+        "build": 2.5,
+        "raster": 1.9,
+        "total": 5.2
+      },
+      {
+        "build": 2.2,
+        "raster": 2.9,
+        "total": 5.5
+      },
+      {
+        "build": 5.3,
+        "raster": 2.2,
+        "total": 8
+      },
+      {
+        "build": 3.4,
+        "raster": 2.4,
+        "total": 6.1
+      },
+      {
+        "build": 4.3,
+        "raster": 3,
+        "total": 8.1
+      },
+      {
+        "build": 22,
+        "raster": 2.6,
+        "total": 27.9
+      },
+      {
+        "build": 12.5,
+        "raster": 2.3,
+        "total": 15.3
+      },
+      {
+        "build": 1.3,
+        "raster": 0.6,
+        "total": 2.1
+      },
+      {
+        "build": 2.7,
+        "raster": 20.9,
+        "total": 24
+      },
+      {
+        "build": 2.6,
+        "raster": 2.9,
+        "total": 5.9
+      },
+      {
+        "build": 7.3,
+        "raster": 3.3,
+        "total": 14.3
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.5
+      },
+      {
+        "build": 2.3,
+        "raster": 1,
+        "total": 3.6
+      },
+      {
+        "build": 1.9,
+        "raster": 0.9,
+        "total": 3.6
+      },
+      {
+        "build": 3.7,
+        "raster": 2,
+        "total": 6.3
+      },
+      {
+        "build": 2.1,
+        "raster": 1.1,
+        "total": 3.7
+      },
+      {
+        "build": 2.1,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.5
+      },
+      {
+        "build": 2.3,
+        "raster": 1,
+        "total": 3.7
+      },
+      {
+        "build": 2,
+        "raster": 1,
+        "total": 3.6
+      },
+      {
+        "build": 2.5,
+        "raster": 1,
+        "total": 4
+      },
+      {
+        "build": 2.2,
+        "raster": 2.1,
+        "total": 4.7
+      },
+      {
+        "build": 2,
+        "raster": 1.7,
+        "total": 4.2
+      },
+      {
+        "build": 2.2,
+        "raster": 0.9,
+        "total": 3.6
+      },
+      {
+        "build": 2.4,
+        "raster": 0.9,
+        "total": 3.6
+      },
+      {
+        "build": 2.5,
+        "raster": 0.9,
+        "total": 4.4
+      },
+      {
+        "build": 1.6,
+        "raster": 1.6,
+        "total": 4.2
+      },
+      {
+        "build": 2.4,
+        "raster": 1.1,
+        "total": 3.9
+      },
+      {
+        "build": 1.9,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 2.1,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 2.4,
+        "raster": 0.9,
+        "total": 3.8
+      },
+      {
+        "build": 2.1,
+        "raster": 1.1,
+        "total": 3.7
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 3.9
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.6
+      },
+      {
+        "build": 2.3,
+        "raster": 1.2,
+        "total": 4.1
+      },
+      {
+        "build": 1.4,
+        "raster": 1.4,
+        "total": 3.2
+      },
+      {
+        "build": 2,
+        "raster": 1.1,
+        "total": 4.2
+      },
+      {
+        "build": 1.3,
+        "raster": 1.5,
+        "total": 3.4
+      },
+      {
+        "build": 2.7,
+        "raster": 1,
+        "total": 4
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.8,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 1.2,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 2.7
+      },
+      {
+        "build": 1.2,
+        "raster": 1.3,
+        "total": 2.9
+      },
+      {
+        "build": 1.9,
+        "raster": 0.8,
+        "total": 3.3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3
+      }
+    ],
+    "label": "after",
+    "phase": "cold_start",
+    "requests": 1
+  },
+  "profile": {
+    "frame_count": 317,
+    "avg_build_ms": 3.73,
+    "avg_raster_ms": 1.18,
+    "avg_total_ms": 5.64,
+    "p90_build_ms": 8.2,
+    "p90_raster_ms": 1.6,
+    "max_build_ms": 19.6,
+    "max_raster_ms": 3.1,
+    "jank_frames": 4,
+    "yellow_frames": 4,
+    "red_frames": 0,
+    "samples": [
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.1
+      },
+      {
+        "build": 3,
+        "raster": 1,
+        "total": 4.4
+      },
+      {
+        "build": 1.4,
+        "raster": 0.7,
+        "total": 2.5
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.2,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 1.5,
+        "raster": 0.7,
+        "total": 2.4
+      },
+      {
+        "build": 5.8,
+        "raster": 1.1,
+        "total": 7.1
+      },
+      {
+        "build": 7.9,
+        "raster": 0.9,
+        "total": 9.1
+      },
+      {
+        "build": 7.7,
+        "raster": 1.6,
+        "total": 10.4
+      },
+      {
+        "build": 8.5,
+        "raster": 1.4,
+        "total": 11
+      },
+      {
+        "build": 19.6,
+        "raster": 1.6,
+        "total": 22.1
+      },
+      {
+        "build": 7.3,
+        "raster": 1.6,
+        "total": 9.7
+      },
+      {
+        "build": 7.3,
+        "raster": 1.8,
+        "total": 10.1
+      },
+      {
+        "build": 5.5,
+        "raster": 1.4,
+        "total": 8.1
+      },
+      {
+        "build": 6.8,
+        "raster": 1.7,
+        "total": 9
+      },
+      {
+        "build": 4.8,
+        "raster": 1.4,
+        "total": 15.5
+      },
+      {
+        "build": 3.1,
+        "raster": 1.5,
+        "total": 5.4
+      },
+      {
+        "build": 3.5,
+        "raster": 1.2,
+        "total": 5.1
+      },
+      {
+        "build": 11.2,
+        "raster": 1.7,
+        "total": 13.8
+      },
+      {
+        "build": 6.1,
+        "raster": 1.4,
+        "total": 8.6
+      },
+      {
+        "build": 11.3,
+        "raster": 1.2,
+        "total": 13.4
+      },
+      {
+        "build": 8,
+        "raster": 1.4,
+        "total": 10.7
+      },
+      {
+        "build": 5.9,
+        "raster": 1,
+        "total": 7.7
+      },
+      {
+        "build": 9.2,
+        "raster": 1.3,
+        "total": 11.9
+      },
+      {
+        "build": 7.8,
+        "raster": 1.2,
+        "total": 10.4
+      },
+      {
+        "build": 6.4,
+        "raster": 1.3,
+        "total": 9
+      },
+      {
+        "build": 3.6,
+        "raster": 1.4,
+        "total": 5.6
+      },
+      {
+        "build": 8.8,
+        "raster": 1.2,
+        "total": 15.8
+      },
+      {
+        "build": 2.4,
+        "raster": 1.8,
+        "total": 5.2
+      },
+      {
+        "build": 1.3,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 9.2,
+        "raster": 1.2,
+        "total": 11.8
+      },
+      {
+        "build": 7.4,
+        "raster": 1.4,
+        "total": 9.6
+      },
+      {
+        "build": 8.6,
+        "raster": 1.4,
+        "total": 11
+      },
+      {
+        "build": 8.5,
+        "raster": 1.1,
+        "total": 10.3
+      },
+      {
+        "build": 5.7,
+        "raster": 1.1,
+        "total": 7.6
+      },
+      {
+        "build": 10,
+        "raster": 1,
+        "total": 11.6
+      },
+      {
+        "build": 4.7,
+        "raster": 1.4,
+        "total": 7.7
+      },
+      {
+        "build": 4.9,
+        "raster": 1.3,
+        "total": 7
+      },
+      {
+        "build": 2.1,
+        "raster": 1.4,
+        "total": 10.8
+      },
+      {
+        "build": 2.3,
+        "raster": 2.2,
+        "total": 5.7
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 10.6,
+        "raster": 1.2,
+        "total": 12.9
+      },
+      {
+        "build": 7.4,
+        "raster": 1.1,
+        "total": 10
+      },
+      {
+        "build": 11.1,
+        "raster": 1.3,
+        "total": 13.3
+      },
+      {
+        "build": 10.3,
+        "raster": 2.3,
+        "total": 14.2
+      },
+      {
+        "build": 17.4,
+        "raster": 1.2,
+        "total": 20.8
+      },
+      {
+        "build": 6.3,
+        "raster": 1.2,
+        "total": 8.5
+      },
+      {
+        "build": 1.9,
+        "raster": 3.1,
+        "total": 11.2
+      },
+      {
+        "build": 2.2,
+        "raster": 1.4,
+        "total": 4.7
+      },
+      {
+        "build": 2.3,
+        "raster": 1.2,
+        "total": 4.2
+      },
+      {
+        "build": 11,
+        "raster": 1.4,
+        "total": 13.7
+      },
+      {
+        "build": 6.4,
+        "raster": 1.2,
+        "total": 8.9
+      },
+      {
+        "build": 8.2,
+        "raster": 1.2,
+        "total": 10.4
+      },
+      {
+        "build": 17.3,
+        "raster": 2.3,
+        "total": 20.9
+      },
+      {
+        "build": 12.1,
+        "raster": 1.4,
+        "total": 14.7
+      },
+      {
+        "build": 13.5,
+        "raster": 1.3,
+        "total": 15.9
+      },
+      {
+        "build": 4.7,
+        "raster": 1.2,
+        "total": 6.4
+      },
+      {
+        "build": 3.6,
+        "raster": 1.8,
+        "total": 6.4
+      },
+      {
+        "build": 1.6,
+        "raster": 1.3,
+        "total": 7.9
+      },
+      {
+        "build": 1.3,
+        "raster": 1.2,
+        "total": 3.3
+      },
+      {
+        "build": 10.7,
+        "raster": 1.3,
+        "total": 13
+      },
+      {
+        "build": 9,
+        "raster": 0.9,
+        "total": 10.9
+      },
+      {
+        "build": 5.7,
+        "raster": 1.6,
+        "total": 8.2
+      },
+      {
+        "build": 5.7,
+        "raster": 1.4,
+        "total": 8.1
+      },
+      {
+        "build": 8.5,
+        "raster": 1.1,
+        "total": 10.2
+      },
+      {
+        "build": 5.2,
+        "raster": 1,
+        "total": 6.9
+      },
+      {
+        "build": 6.3,
+        "raster": 1.6,
+        "total": 9.1
+      },
+      {
+        "build": 6.2,
+        "raster": 0.9,
+        "total": 7.7
+      },
+      {
+        "build": 3.9,
+        "raster": 1.1,
+        "total": 5.4
+      },
+      {
+        "build": 2.7,
+        "raster": 1.4,
+        "total": 4.9
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 6.8,
+        "raster": 0.9,
+        "total": 8.3
+      },
+      {
+        "build": 7.1,
+        "raster": 1.4,
+        "total": 9.7
+      },
+      {
+        "build": 8,
+        "raster": 1.2,
+        "total": 9.9
+      },
+      {
+        "build": 7.7,
+        "raster": 1.2,
+        "total": 9.5
+      },
+      {
+        "build": 8.6,
+        "raster": 1.5,
+        "total": 10.9
+      },
+      {
+        "build": 6.8,
+        "raster": 1.3,
+        "total": 8.9
+      },
+      {
+        "build": 5.4,
+        "raster": 0.7,
+        "total": 6.9
+      },
+      {
+        "build": 3.9,
+        "raster": 0.7,
+        "total": 5.1
+      },
+      {
+        "build": 2.3,
+        "raster": 0.9,
+        "total": 3.9
+      },
+      {
+        "build": 4.1,
+        "raster": 0.8,
+        "total": 5.3
+      },
+      {
+        "build": 1.9,
+        "raster": 1.1,
+        "total": 3.6
+      },
+      {
+        "build": 1.4,
+        "raster": 1.4,
+        "total": 3.1
+      },
+      {
+        "build": 5.1,
+        "raster": 1.2,
+        "total": 7.2
+      },
+      {
+        "build": 7.2,
+        "raster": 1.1,
+        "total": 8.9
+      },
+      {
+        "build": 5.3,
+        "raster": 1.2,
+        "total": 7.2
+      },
+      {
+        "build": 5.2,
+        "raster": 1.1,
+        "total": 7.1
+      },
+      {
+        "build": 8.1,
+        "raster": 1.2,
+        "total": 9.9
+      },
+      {
+        "build": 5.3,
+        "raster": 1.2,
+        "total": 7.1
+      },
+      {
+        "build": 5.6,
+        "raster": 1.3,
+        "total": 7.5
+      },
+      {
+        "build": 3.2,
+        "raster": 1.2,
+        "total": 5.9
+      },
+      {
+        "build": 4.8,
+        "raster": 1.5,
+        "total": 7.3
+      },
+      {
+        "build": 3.6,
+        "raster": 1.2,
+        "total": 5.1
+      },
+      {
+        "build": 2.1,
+        "raster": 1.5,
+        "total": 4.5
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.3
+      },
+      {
+        "build": 1.4,
+        "raster": 1.6,
+        "total": 3.4
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.9,
+        "raster": 1.6,
+        "total": 4.1
+      },
+      {
+        "build": 2.1,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.9
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 1.9,
+        "raster": 1.1,
+        "total": 3.5
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.5,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.7,
+        "total": 2.4
+      },
+      {
+        "build": 2.1,
+        "raster": 1.6,
+        "total": 4.2
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.4,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 2.4,
+        "raster": 0.8,
+        "total": 3.4
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 2,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.8
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 2.6
+      },
+      {
+        "build": 1.5,
+        "raster": 1,
+        "total": 2.8
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 2.2,
+        "raster": 1.2,
+        "total": 3.7
+      },
+      {
+        "build": 2.5,
+        "raster": 0.9,
+        "total": 3.7
+      },
+      {
+        "build": 2,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.5
+      },
+      {
+        "build": 2.2,
+        "raster": 0.9,
+        "total": 3.4
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.2
+      },
+      {
+        "build": 1.9,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 2,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 2,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 2.4,
+        "raster": 1.1,
+        "total": 3.9
+      },
+      {
+        "build": 1.9,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 1.4,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.7,
+        "raster": 0.6,
+        "total": 2.7
+      },
+      {
+        "build": 2.1,
+        "raster": 1.1,
+        "total": 3.6
+      },
+      {
+        "build": 1.9,
+        "raster": 0.7,
+        "total": 3
+      },
+      {
+        "build": 1.5,
+        "raster": 1.3,
+        "total": 3.1
+      },
+      {
+        "build": 1.4,
+        "raster": 1,
+        "total": 2.8
+      },
+      {
+        "build": 16.9,
+        "raster": 2.1,
+        "total": 21.1
+      },
+      {
+        "build": 3,
+        "raster": 0.7,
+        "total": 4.3
+      },
+      {
+        "build": 3,
+        "raster": 0.6,
+        "total": 3.8
+      },
+      {
+        "build": 2.3,
+        "raster": 0.7,
+        "total": 3.3
+      },
+      {
+        "build": 4,
+        "raster": 2.4,
+        "total": 8.3
+      },
+      {
+        "build": 2,
+        "raster": 1,
+        "total": 3.5
+      },
+      {
+        "build": 2.4,
+        "raster": 1,
+        "total": 3.9
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 2.7
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.8,
+        "raster": 1.3,
+        "total": 3.5
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 2.7
+      },
+      {
+        "build": 1.6,
+        "raster": 1.2,
+        "total": 3.2
+      },
+      {
+        "build": 1.4,
+        "raster": 0.8,
+        "total": 2.4
+      },
+      {
+        "build": 1.4,
+        "raster": 0.8,
+        "total": 2.5
+      },
+      {
+        "build": 1.4,
+        "raster": 0.7,
+        "total": 2.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.4,
+        "raster": 0.6,
+        "total": 2.3
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.4,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 1.9,
+        "raster": 1.1,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.4
+      },
+      {
+        "build": 2,
+        "raster": 1.8,
+        "total": 4.6
+      },
+      {
+        "build": 1.5,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.1,
+        "raster": 1.1,
+        "total": 2.8
+      },
+      {
+        "build": 1.1,
+        "raster": 1.1,
+        "total": 2.5
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.5,
+        "raster": 1.1,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 2,
+        "raster": 1.4,
+        "total": 4
+      },
+      {
+        "build": 1.9,
+        "raster": 1.6,
+        "total": 4
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.9
+      },
+      {
+        "build": 2.8,
+        "raster": 0.9,
+        "total": 4.1
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1.3,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3
+      },
+      {
+        "build": 1.3,
+        "raster": 1.3,
+        "total": 2.9
+      },
+      {
+        "build": 2.1,
+        "raster": 1.3,
+        "total": 4
+      },
+      {
+        "build": 1.4,
+        "raster": 1.1,
+        "total": 2.9
+      },
+      {
+        "build": 1.6,
+        "raster": 1,
+        "total": 2.9
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.7
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 2.9
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.2
+      },
+      {
+        "build": 1.1,
+        "raster": 1.2,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 1.2,
+        "total": 3.2
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.5,
+        "raster": 0.9,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 3.1
+      },
+      {
+        "build": 1.8,
+        "raster": 2.2,
+        "total": 4.5
+      },
+      {
+        "build": 2.5,
+        "raster": 1.4,
+        "total": 4.3
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.1
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 0.8,
+        "total": 2.7
+      },
+      {
+        "build": 1.9,
+        "raster": 0.8,
+        "total": 3
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 1.6,
+        "raster": 0.8,
+        "total": 2.8
+      },
+      {
+        "build": 1.6,
+        "raster": 1.3,
+        "total": 3.2
+      },
+      {
+        "build": 1.8,
+        "raster": 0.7,
+        "total": 3
+      },
+      {
+        "build": 10.1,
+        "raster": 0.8,
+        "total": 11.5
+      },
+      {
+        "build": 2.2,
+        "raster": 1.4,
+        "total": 4.2
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 1.9,
+        "raster": 1.3,
+        "total": 3.6
+      },
+      {
+        "build": 1.8,
+        "raster": 1.1,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 1.6,
+        "raster": 1.7,
+        "total": 4
+      },
+      {
+        "build": 1.9,
+        "raster": 1.8,
+        "total": 4.3
+      },
+      {
+        "build": 1.2,
+        "raster": 1,
+        "total": 2.6
+      },
+      {
+        "build": 2.2,
+        "raster": 1.1,
+        "total": 3.7
+      },
+      {
+        "build": 2,
+        "raster": 0.9,
+        "total": 3.3
+      },
+      {
+        "build": 1.1,
+        "raster": 1.6,
+        "total": 3.1
+      },
+      {
+        "build": 1.8,
+        "raster": 1.2,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1.1,
+        "total": 3.4
+      },
+      {
+        "build": 2.1,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 1.4,
+        "raster": 1.4,
+        "total": 3.2
+      },
+      {
+        "build": 1.7,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 1.9,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 1.7,
+        "raster": 1.7,
+        "total": 4.2
+      },
+      {
+        "build": 1.3,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 2.1,
+        "raster": 1.8,
+        "total": 4.4
+      },
+      {
+        "build": 2.4,
+        "raster": 1.3,
+        "total": 4.1
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.3
+      },
+      {
+        "build": 1.4,
+        "raster": 1.4,
+        "total": 3.2
+      },
+      {
+        "build": 1.1,
+        "raster": 0.9,
+        "total": 2.6
+      },
+      {
+        "build": 7.4,
+        "raster": 1.1,
+        "total": 9.1
+      },
+      {
+        "build": 5.8,
+        "raster": 1.3,
+        "total": 8
+      },
+      {
+        "build": 7.9,
+        "raster": 1.6,
+        "total": 10.3
+      },
+      {
+        "build": 7.1,
+        "raster": 1.4,
+        "total": 9.5
+      },
+      {
+        "build": 5.4,
+        "raster": 1.7,
+        "total": 9
+      },
+      {
+        "build": 6.3,
+        "raster": 1,
+        "total": 8.2
+      },
+      {
+        "build": 8.5,
+        "raster": 1.2,
+        "total": 10.5
+      },
+      {
+        "build": 6.7,
+        "raster": 1.6,
+        "total": 9.4
+      },
+      {
+        "build": 2.6,
+        "raster": 1.1,
+        "total": 4
+      },
+      {
+        "build": 3.7,
+        "raster": 0.8,
+        "total": 4.8
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.7
+      },
+      {
+        "build": 1.8,
+        "raster": 0.9,
+        "total": 3.1
+      },
+      {
+        "build": 5.7,
+        "raster": 1.3,
+        "total": 8
+      },
+      {
+        "build": 6.9,
+        "raster": 1.7,
+        "total": 9.4
+      },
+      {
+        "build": 6.1,
+        "raster": 1.5,
+        "total": 8.9
+      },
+      {
+        "build": 10.9,
+        "raster": 1.2,
+        "total": 12.9
+      },
+      {
+        "build": 6.2,
+        "raster": 1.8,
+        "total": 9.3
+      },
+      {
+        "build": 5.7,
+        "raster": 1.2,
+        "total": 7.8
+      },
+      {
+        "build": 6.2,
+        "raster": 1.2,
+        "total": 7.9
+      },
+      {
+        "build": 6.1,
+        "raster": 1.2,
+        "total": 8.2
+      },
+      {
+        "build": 2.4,
+        "raster": 0.9,
+        "total": 3.9
+      },
+      {
+        "build": 1.5,
+        "raster": 1.2,
+        "total": 3.3
+      },
+      {
+        "build": 2.4,
+        "raster": 1.3,
+        "total": 4.4
+      },
+      {
+        "build": 2.1,
+        "raster": 0.9,
+        "total": 3.4
+      },
+      {
+        "build": 9.7,
+        "raster": 1.1,
+        "total": 11.3
+      },
+      {
+        "build": 5.5,
+        "raster": 2.1,
+        "total": 17.3
+      },
+      {
+        "build": 7.4,
+        "raster": 1.4,
+        "total": 9.6
+      },
+      {
+        "build": 7.6,
+        "raster": 1.5,
+        "total": 10.2
+      },
+      {
+        "build": 15,
+        "raster": 1.6,
+        "total": 18.2
+      },
+      {
+        "build": 5.1,
+        "raster": 1.4,
+        "total": 7.5
+      },
+      {
+        "build": 5.9,
+        "raster": 1.2,
+        "total": 8.1
+      },
+      {
+        "build": 5.5,
+        "raster": 1.1,
+        "total": 7
+      },
+      {
+        "build": 2.8,
+        "raster": 1.3,
+        "total": 4.9
+      },
+      {
+        "build": 2,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 1.7,
+        "raster": 1.2,
+        "total": 3.4
+      },
+      {
+        "build": 3.1,
+        "raster": 1.5,
+        "total": 5
+      },
+      {
+        "build": 8.3,
+        "raster": 0.9,
+        "total": 10.2
+      },
+      {
+        "build": 7.9,
+        "raster": 2.6,
+        "total": 11.3
+      },
+      {
+        "build": 14.2,
+        "raster": 2.8,
+        "total": 17.9
+      },
+      {
+        "build": 7.7,
+        "raster": 1.1,
+        "total": 9.6
+      },
+      {
+        "build": 11.4,
+        "raster": 1,
+        "total": 13
+      },
+      {
+        "build": 5.7,
+        "raster": 1.2,
+        "total": 7.9
+      },
+      {
+        "build": 4.5,
+        "raster": 0.9,
+        "total": 5.9
+      },
+      {
+        "build": 6,
+        "raster": 1.2,
+        "total": 7.5
+      },
+      {
+        "build": 3.1,
+        "raster": 1.2,
+        "total": 5.1
+      },
+      {
+        "build": 1.9,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.5,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.9,
+        "raster": 0.9,
+        "total": 3.2
+      },
+      {
+        "build": 1.2,
+        "raster": 1.2,
+        "total": 3.3
+      },
+      {
+        "build": 1.7,
+        "raster": 1,
+        "total": 3.2
+      },
+      {
+        "build": 1.6,
+        "raster": 0.9,
+        "total": 3
+      },
+      {
+        "build": 2.1,
+        "raster": 1.1,
+        "total": 3.5
+      },
+      {
+        "build": 1.4,
+        "raster": 1.1,
+        "total": 2.8
+      },
+      {
+        "build": 1.9,
+        "raster": 1.8,
+        "total": 4.6
+      },
+      {
+        "build": 1.1,
+        "raster": 1.1,
+        "total": 2.6
+      },
+      {
+        "build": 1.6,
+        "raster": 1.1,
+        "total": 4.1
+      },
+      {
+        "build": 1.9,
+        "raster": 1,
+        "total": 3.3
+      },
+      {
+        "build": 1.9,
+        "raster": 1.2,
+        "total": 3.5
+      },
+      {
+        "build": 1.8,
+        "raster": 1.5,
+        "total": 4
+      },
+      {
+        "build": 1.9,
+        "raster": 1,
+        "total": 3.4
+      },
+      {
+        "build": 2.2,
+        "raster": 1.3,
+        "total": 3.9
+      },
+      {
+        "build": 2.2,
+        "raster": 1,
+        "total": 3.6
+      },
+      {
+        "build": 1.8,
+        "raster": 1,
+        "total": 3.1
+      },
+      {
+        "build": 1.4,
+        "raster": 1.3,
+        "total": 3.1
+      },
+      {
+        "build": 1.2,
+        "raster": 1.1,
+        "total": 2.7
+      },
+      {
+        "build": 3,
+        "raster": 1.2,
+        "total": 4.5
+      }
+    ],
+    "label": "after",
+    "phase": "steady_state",
+    "requests": 1,
+    "total_requests": 2
+  },
+  "phases": {
+    "scroll1": {
+      "frame_count": 147,
+      "avg_build_ms": 4.58,
+      "avg_raster_ms": 1.2,
+      "avg_total_ms": 6.66,
+      "p90_build_ms": 9.2,
+      "p90_raster_ms": 1.6,
+      "max_build_ms": 19.6,
+      "max_raster_ms": 3.1,
+      "jank_frames": 3,
+      "yellow_frames": 3,
+      "red_frames": 0,
+      "samples": [
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3.1
+        },
+        {
+          "build": 3,
+          "raster": 1,
+          "total": 4.4
+        },
+        {
+          "build": 1.4,
+          "raster": 0.7,
+          "total": 2.5
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.2,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 1.5,
+          "raster": 0.7,
+          "total": 2.4
+        },
+        {
+          "build": 5.8,
+          "raster": 1.1,
+          "total": 7.1
+        },
+        {
+          "build": 7.9,
+          "raster": 0.9,
+          "total": 9.1
+        },
+        {
+          "build": 7.7,
+          "raster": 1.6,
+          "total": 10.4
+        },
+        {
+          "build": 8.5,
+          "raster": 1.4,
+          "total": 11
+        },
+        {
+          "build": 19.6,
+          "raster": 1.6,
+          "total": 22.1
+        },
+        {
+          "build": 7.3,
+          "raster": 1.6,
+          "total": 9.7
+        },
+        {
+          "build": 7.3,
+          "raster": 1.8,
+          "total": 10.1
+        },
+        {
+          "build": 5.5,
+          "raster": 1.4,
+          "total": 8.1
+        },
+        {
+          "build": 6.8,
+          "raster": 1.7,
+          "total": 9
+        },
+        {
+          "build": 4.8,
+          "raster": 1.4,
+          "total": 15.5
+        },
+        {
+          "build": 3.1,
+          "raster": 1.5,
+          "total": 5.4
+        },
+        {
+          "build": 3.5,
+          "raster": 1.2,
+          "total": 5.1
+        },
+        {
+          "build": 11.2,
+          "raster": 1.7,
+          "total": 13.8
+        },
+        {
+          "build": 6.1,
+          "raster": 1.4,
+          "total": 8.6
+        },
+        {
+          "build": 11.3,
+          "raster": 1.2,
+          "total": 13.4
+        },
+        {
+          "build": 8,
+          "raster": 1.4,
+          "total": 10.7
+        },
+        {
+          "build": 5.9,
+          "raster": 1,
+          "total": 7.7
+        },
+        {
+          "build": 9.2,
+          "raster": 1.3,
+          "total": 11.9
+        },
+        {
+          "build": 7.8,
+          "raster": 1.2,
+          "total": 10.4
+        },
+        {
+          "build": 6.4,
+          "raster": 1.3,
+          "total": 9
+        },
+        {
+          "build": 3.6,
+          "raster": 1.4,
+          "total": 5.6
+        },
+        {
+          "build": 8.8,
+          "raster": 1.2,
+          "total": 15.8
+        },
+        {
+          "build": 2.4,
+          "raster": 1.8,
+          "total": 5.2
+        },
+        {
+          "build": 1.3,
+          "raster": 1.3,
+          "total": 3.9
+        },
+        {
+          "build": 9.2,
+          "raster": 1.2,
+          "total": 11.8
+        },
+        {
+          "build": 7.4,
+          "raster": 1.4,
+          "total": 9.6
+        },
+        {
+          "build": 8.6,
+          "raster": 1.4,
+          "total": 11
+        },
+        {
+          "build": 8.5,
+          "raster": 1.1,
+          "total": 10.3
+        },
+        {
+          "build": 5.7,
+          "raster": 1.1,
+          "total": 7.6
+        },
+        {
+          "build": 10,
+          "raster": 1,
+          "total": 11.6
+        },
+        {
+          "build": 4.7,
+          "raster": 1.4,
+          "total": 7.7
+        },
+        {
+          "build": 4.9,
+          "raster": 1.3,
+          "total": 7
+        },
+        {
+          "build": 2.1,
+          "raster": 1.4,
+          "total": 10.8
+        },
+        {
+          "build": 2.3,
+          "raster": 2.2,
+          "total": 5.7
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 10.6,
+          "raster": 1.2,
+          "total": 12.9
+        },
+        {
+          "build": 7.4,
+          "raster": 1.1,
+          "total": 10
+        },
+        {
+          "build": 11.1,
+          "raster": 1.3,
+          "total": 13.3
+        },
+        {
+          "build": 10.3,
+          "raster": 2.3,
+          "total": 14.2
+        },
+        {
+          "build": 17.4,
+          "raster": 1.2,
+          "total": 20.8
+        },
+        {
+          "build": 6.3,
+          "raster": 1.2,
+          "total": 8.5
+        },
+        {
+          "build": 1.9,
+          "raster": 3.1,
+          "total": 11.2
+        },
+        {
+          "build": 2.2,
+          "raster": 1.4,
+          "total": 4.7
+        },
+        {
+          "build": 2.3,
+          "raster": 1.2,
+          "total": 4.2
+        },
+        {
+          "build": 11,
+          "raster": 1.4,
+          "total": 13.7
+        },
+        {
+          "build": 6.4,
+          "raster": 1.2,
+          "total": 8.9
+        },
+        {
+          "build": 8.2,
+          "raster": 1.2,
+          "total": 10.4
+        },
+        {
+          "build": 17.3,
+          "raster": 2.3,
+          "total": 20.9
+        },
+        {
+          "build": 12.1,
+          "raster": 1.4,
+          "total": 14.7
+        },
+        {
+          "build": 13.5,
+          "raster": 1.3,
+          "total": 15.9
+        },
+        {
+          "build": 4.7,
+          "raster": 1.2,
+          "total": 6.4
+        },
+        {
+          "build": 3.6,
+          "raster": 1.8,
+          "total": 6.4
+        },
+        {
+          "build": 1.6,
+          "raster": 1.3,
+          "total": 7.9
+        },
+        {
+          "build": 1.3,
+          "raster": 1.2,
+          "total": 3.3
+        },
+        {
+          "build": 10.7,
+          "raster": 1.3,
+          "total": 13
+        },
+        {
+          "build": 9,
+          "raster": 0.9,
+          "total": 10.9
+        },
+        {
+          "build": 5.7,
+          "raster": 1.6,
+          "total": 8.2
+        },
+        {
+          "build": 5.7,
+          "raster": 1.4,
+          "total": 8.1
+        },
+        {
+          "build": 8.5,
+          "raster": 1.1,
+          "total": 10.2
+        },
+        {
+          "build": 5.2,
+          "raster": 1,
+          "total": 6.9
+        },
+        {
+          "build": 6.3,
+          "raster": 1.6,
+          "total": 9.1
+        },
+        {
+          "build": 6.2,
+          "raster": 0.9,
+          "total": 7.7
+        },
+        {
+          "build": 3.9,
+          "raster": 1.1,
+          "total": 5.4
+        },
+        {
+          "build": 2.7,
+          "raster": 1.4,
+          "total": 4.9
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 6.8,
+          "raster": 0.9,
+          "total": 8.3
+        },
+        {
+          "build": 7.1,
+          "raster": 1.4,
+          "total": 9.7
+        },
+        {
+          "build": 8,
+          "raster": 1.2,
+          "total": 9.9
+        },
+        {
+          "build": 7.7,
+          "raster": 1.2,
+          "total": 9.5
+        },
+        {
+          "build": 8.6,
+          "raster": 1.5,
+          "total": 10.9
+        },
+        {
+          "build": 6.8,
+          "raster": 1.3,
+          "total": 8.9
+        },
+        {
+          "build": 5.4,
+          "raster": 0.7,
+          "total": 6.9
+        },
+        {
+          "build": 3.9,
+          "raster": 0.7,
+          "total": 5.1
+        },
+        {
+          "build": 2.3,
+          "raster": 0.9,
+          "total": 3.9
+        },
+        {
+          "build": 4.1,
+          "raster": 0.8,
+          "total": 5.3
+        },
+        {
+          "build": 1.9,
+          "raster": 1.1,
+          "total": 3.6
+        },
+        {
+          "build": 1.4,
+          "raster": 1.4,
+          "total": 3.1
+        },
+        {
+          "build": 5.1,
+          "raster": 1.2,
+          "total": 7.2
+        },
+        {
+          "build": 7.2,
+          "raster": 1.1,
+          "total": 8.9
+        },
+        {
+          "build": 5.3,
+          "raster": 1.2,
+          "total": 7.2
+        },
+        {
+          "build": 5.2,
+          "raster": 1.1,
+          "total": 7.1
+        },
+        {
+          "build": 8.1,
+          "raster": 1.2,
+          "total": 9.9
+        },
+        {
+          "build": 5.3,
+          "raster": 1.2,
+          "total": 7.1
+        },
+        {
+          "build": 5.6,
+          "raster": 1.3,
+          "total": 7.5
+        },
+        {
+          "build": 3.2,
+          "raster": 1.2,
+          "total": 5.9
+        },
+        {
+          "build": 4.8,
+          "raster": 1.5,
+          "total": 7.3
+        },
+        {
+          "build": 3.6,
+          "raster": 1.2,
+          "total": 5.1
+        },
+        {
+          "build": 2.1,
+          "raster": 1.5,
+          "total": 4.5
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.3
+        },
+        {
+          "build": 1.4,
+          "raster": 1.6,
+          "total": 3.4
+        },
+        {
+          "build": 1.9,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 1.9,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.9,
+          "raster": 1.6,
+          "total": 4.1
+        },
+        {
+          "build": 2.1,
+          "raster": 1.3,
+          "total": 3.9
+        },
+        {
+          "build": 1.8,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 2.9
+        },
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 1.9,
+          "raster": 1.1,
+          "total": 3.5
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.5,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.6,
+          "raster": 0.8,
+          "total": 2.7
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 0.7,
+          "total": 2.4
+        },
+        {
+          "build": 2.1,
+          "raster": 1.6,
+          "total": 4.2
+        },
+        {
+          "build": 1.8,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.4,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 2.4,
+          "raster": 0.8,
+          "total": 3.4
+        },
+        {
+          "build": 1.5,
+          "raster": 0.8,
+          "total": 2.6
+        },
+        {
+          "build": 2,
+          "raster": 1,
+          "total": 3.4
+        },
+        {
+          "build": 1.7,
+          "raster": 0.8,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 2.8
+        },
+        {
+          "build": 1.2,
+          "raster": 1.1,
+          "total": 2.6
+        },
+        {
+          "build": 1.5,
+          "raster": 1,
+          "total": 2.8
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 1.9,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 2.2,
+          "raster": 1.2,
+          "total": 3.7
+        },
+        {
+          "build": 2.5,
+          "raster": 0.9,
+          "total": 3.7
+        },
+        {
+          "build": 2,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3.2
+        },
+        {
+          "build": 2.2,
+          "raster": 1,
+          "total": 3.5
+        },
+        {
+          "build": 2.2,
+          "raster": 0.9,
+          "total": 3.4
+        },
+        {
+          "build": 1.8,
+          "raster": 1,
+          "total": 3.2
+        },
+        {
+          "build": 1.9,
+          "raster": 0.9,
+          "total": 3.3
+        },
+        {
+          "build": 1.7,
+          "raster": 0.8,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 2,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 2,
+          "raster": 1,
+          "total": 3.4
+        },
+        {
+          "build": 2.4,
+          "raster": 1.1,
+          "total": 3.9
+        },
+        {
+          "build": 1.9,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.5,
+          "raster": 0.8,
+          "total": 2.6
+        },
+        {
+          "build": 1.4,
+          "raster": 0.9,
+          "total": 2.7
+        }
+      ],
+      "label": "after",
+      "phase": "scroll1"
+    },
+    "detail": {
+      "frame_count": 9,
+      "avg_build_ms": 3.76,
+      "avg_raster_ms": 0.98,
+      "avg_total_ms": 5.3,
+      "p90_build_ms": 16.9,
+      "p90_raster_ms": 2.1,
+      "max_build_ms": 16.9,
+      "max_raster_ms": 2.1,
+      "jank_frames": 1,
+      "yellow_frames": 1,
+      "red_frames": 0,
+      "samples": [
+        {
+          "build": 1.7,
+          "raster": 0.6,
+          "total": 2.7
+        },
+        {
+          "build": 2.1,
+          "raster": 1.1,
+          "total": 3.6
+        },
+        {
+          "build": 1.9,
+          "raster": 0.7,
+          "total": 3
+        },
+        {
+          "build": 1.5,
+          "raster": 1.3,
+          "total": 3.1
+        },
+        {
+          "build": 1.4,
+          "raster": 1,
+          "total": 2.8
+        },
+        {
+          "build": 16.9,
+          "raster": 2.1,
+          "total": 21.1
+        },
+        {
+          "build": 3,
+          "raster": 0.7,
+          "total": 4.3
+        },
+        {
+          "build": 3,
+          "raster": 0.6,
+          "total": 3.8
+        },
+        {
+          "build": 2.3,
+          "raster": 0.7,
+          "total": 3.3
+        }
+      ],
+      "label": "after",
+      "phase": "detail"
+    },
+    "back": {
+      "frame_count": 62,
+      "avg_build_ms": 1.68,
+      "avg_raster_ms": 1.08,
+      "avg_total_ms": 3.19,
+      "p90_build_ms": 2,
+      "p90_raster_ms": 1.3,
+      "max_build_ms": 4,
+      "max_raster_ms": 2.4,
+      "jank_frames": 0,
+      "yellow_frames": 0,
+      "red_frames": 0,
+      "samples": [
+        {
+          "build": 4,
+          "raster": 2.4,
+          "total": 8.3
+        },
+        {
+          "build": 2,
+          "raster": 1,
+          "total": 3.5
+        },
+        {
+          "build": 2.4,
+          "raster": 1,
+          "total": 3.9
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 3.3
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.2,
+          "raster": 1.1,
+          "total": 2.7
+        },
+        {
+          "build": 1.7,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.8,
+          "raster": 1.3,
+          "total": 3.5
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.2,
+          "raster": 1.1,
+          "total": 2.7
+        },
+        {
+          "build": 1.6,
+          "raster": 1.2,
+          "total": 3.2
+        },
+        {
+          "build": 1.4,
+          "raster": 0.8,
+          "total": 2.4
+        },
+        {
+          "build": 1.4,
+          "raster": 0.8,
+          "total": 2.5
+        },
+        {
+          "build": 1.4,
+          "raster": 0.7,
+          "total": 2.3
+        },
+        {
+          "build": 1.7,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.4,
+          "raster": 0.6,
+          "total": 2.3
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.4,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 1.9,
+          "raster": 1.1,
+          "total": 3.3
+        },
+        {
+          "build": 1.7,
+          "raster": 1.1,
+          "total": 3.4
+        },
+        {
+          "build": 2,
+          "raster": 1.8,
+          "total": 4.6
+        },
+        {
+          "build": 1.5,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.7
+        },
+        {
+          "build": 1.1,
+          "raster": 1.1,
+          "total": 2.8
+        },
+        {
+          "build": 1.1,
+          "raster": 1.1,
+          "total": 2.5
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.7
+        },
+        {
+          "build": 1.5,
+          "raster": 0.8,
+          "total": 2.6
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.5,
+          "raster": 1.1,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 0.8,
+          "total": 2.7
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.2
+        },
+        {
+          "build": 2,
+          "raster": 1.4,
+          "total": 4
+        },
+        {
+          "build": 1.9,
+          "raster": 1.6,
+          "total": 4
+        },
+        {
+          "build": 1.8,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 1.6,
+          "raster": 0.8,
+          "total": 2.9
+        },
+        {
+          "build": 2.8,
+          "raster": 0.9,
+          "total": 4.1
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.6,
+          "raster": 1.3,
+          "total": 3.4
+        },
+        {
+          "build": 1.7,
+          "raster": 1,
+          "total": 3
+        },
+        {
+          "build": 1.3,
+          "raster": 1.3,
+          "total": 2.9
+        },
+        {
+          "build": 2.1,
+          "raster": 1.3,
+          "total": 4
+        },
+        {
+          "build": 1.4,
+          "raster": 1.1,
+          "total": 2.9
+        },
+        {
+          "build": 1.6,
+          "raster": 1,
+          "total": 2.9
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.7
+        },
+        {
+          "build": 1.8,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 2.9
+        },
+        {
+          "build": 1.7,
+          "raster": 1.1,
+          "total": 3.2
+        },
+        {
+          "build": 1.1,
+          "raster": 1.2,
+          "total": 2.6
+        },
+        {
+          "build": 1.6,
+          "raster": 1.2,
+          "total": 3.2
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.5,
+          "raster": 0.9,
+          "total": 2.8
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 3.1
+        },
+        {
+          "build": 1.8,
+          "raster": 2.2,
+          "total": 4.5
+        },
+        {
+          "build": 2.5,
+          "raster": 1.4,
+          "total": 4.3
+        }
+      ],
+      "label": "after",
+      "phase": "back"
+    },
+    "refresh": {
+      "frame_count": 26,
+      "avg_build_ms": 2.08,
+      "avg_raster_ms": 1.12,
+      "avg_total_ms": 3.65,
+      "p90_build_ms": 2.2,
+      "p90_raster_ms": 1.6,
+      "max_build_ms": 10.1,
+      "max_raster_ms": 1.8,
+      "jank_frames": 0,
+      "yellow_frames": 0,
+      "red_frames": 0,
+      "samples": [
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3.1
+        },
+        {
+          "build": 1.8,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.7,
+          "raster": 0.8,
+          "total": 2.7
+        },
+        {
+          "build": 1.9,
+          "raster": 0.8,
+          "total": 3
+        },
+        {
+          "build": 1.8,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 1.6,
+          "raster": 0.8,
+          "total": 2.8
+        },
+        {
+          "build": 1.6,
+          "raster": 1.3,
+          "total": 3.2
+        },
+        {
+          "build": 1.8,
+          "raster": 0.7,
+          "total": 3
+        },
+        {
+          "build": 10.1,
+          "raster": 0.8,
+          "total": 11.5
+        },
+        {
+          "build": 2.2,
+          "raster": 1.4,
+          "total": 4.2
+        },
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3.2
+        },
+        {
+          "build": 1.9,
+          "raster": 1.3,
+          "total": 3.6
+        },
+        {
+          "build": 1.8,
+          "raster": 1.1,
+          "total": 3.4
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 1.6,
+          "raster": 1.7,
+          "total": 4
+        },
+        {
+          "build": 1.9,
+          "raster": 1.8,
+          "total": 4.3
+        },
+        {
+          "build": 1.2,
+          "raster": 1,
+          "total": 2.6
+        },
+        {
+          "build": 2.2,
+          "raster": 1.1,
+          "total": 3.7
+        },
+        {
+          "build": 2,
+          "raster": 0.9,
+          "total": 3.3
+        },
+        {
+          "build": 1.1,
+          "raster": 1.6,
+          "total": 3.1
+        },
+        {
+          "build": 1.8,
+          "raster": 1.2,
+          "total": 3.3
+        },
+        {
+          "build": 1.7,
+          "raster": 1.1,
+          "total": 3.4
+        },
+        {
+          "build": 2.1,
+          "raster": 1.3,
+          "total": 3.9
+        },
+        {
+          "build": 1.4,
+          "raster": 1.4,
+          "total": 3.2
+        },
+        {
+          "build": 1.7,
+          "raster": 0.9,
+          "total": 3.2
+        },
+        {
+          "build": 1.9,
+          "raster": 1,
+          "total": 3.4
+        }
+      ],
+      "label": "after",
+      "phase": "refresh"
+    },
+    "scroll2": {
+      "frame_count": 73,
+      "avg_build_ms": 4.33,
+      "avg_raster_ms": 1.26,
+      "avg_total_ms": 6.4,
+      "p90_build_ms": 7.9,
+      "p90_raster_ms": 1.7,
+      "max_build_ms": 15,
+      "max_raster_ms": 2.8,
+      "jank_frames": 0,
+      "yellow_frames": 0,
+      "red_frames": 0,
+      "samples": [
+        {
+          "build": 1.7,
+          "raster": 1.7,
+          "total": 4.2
+        },
+        {
+          "build": 1.3,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 2.1,
+          "raster": 1.8,
+          "total": 4.4
+        },
+        {
+          "build": 2.4,
+          "raster": 1.3,
+          "total": 4.1
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.3
+        },
+        {
+          "build": 1.4,
+          "raster": 1.4,
+          "total": 3.2
+        },
+        {
+          "build": 1.1,
+          "raster": 0.9,
+          "total": 2.6
+        },
+        {
+          "build": 7.4,
+          "raster": 1.1,
+          "total": 9.1
+        },
+        {
+          "build": 5.8,
+          "raster": 1.3,
+          "total": 8
+        },
+        {
+          "build": 7.9,
+          "raster": 1.6,
+          "total": 10.3
+        },
+        {
+          "build": 7.1,
+          "raster": 1.4,
+          "total": 9.5
+        },
+        {
+          "build": 5.4,
+          "raster": 1.7,
+          "total": 9
+        },
+        {
+          "build": 6.3,
+          "raster": 1,
+          "total": 8.2
+        },
+        {
+          "build": 8.5,
+          "raster": 1.2,
+          "total": 10.5
+        },
+        {
+          "build": 6.7,
+          "raster": 1.6,
+          "total": 9.4
+        },
+        {
+          "build": 2.6,
+          "raster": 1.1,
+          "total": 4
+        },
+        {
+          "build": 3.7,
+          "raster": 0.8,
+          "total": 4.8
+        },
+        {
+          "build": 1.8,
+          "raster": 1,
+          "total": 3.7
+        },
+        {
+          "build": 1.8,
+          "raster": 0.9,
+          "total": 3.1
+        },
+        {
+          "build": 5.7,
+          "raster": 1.3,
+          "total": 8
+        },
+        {
+          "build": 6.9,
+          "raster": 1.7,
+          "total": 9.4
+        },
+        {
+          "build": 6.1,
+          "raster": 1.5,
+          "total": 8.9
+        },
+        {
+          "build": 10.9,
+          "raster": 1.2,
+          "total": 12.9
+        },
+        {
+          "build": 6.2,
+          "raster": 1.8,
+          "total": 9.3
+        },
+        {
+          "build": 5.7,
+          "raster": 1.2,
+          "total": 7.8
+        },
+        {
+          "build": 6.2,
+          "raster": 1.2,
+          "total": 7.9
+        },
+        {
+          "build": 6.1,
+          "raster": 1.2,
+          "total": 8.2
+        },
+        {
+          "build": 2.4,
+          "raster": 0.9,
+          "total": 3.9
+        },
+        {
+          "build": 1.5,
+          "raster": 1.2,
+          "total": 3.3
+        },
+        {
+          "build": 2.4,
+          "raster": 1.3,
+          "total": 4.4
+        },
+        {
+          "build": 2.1,
+          "raster": 0.9,
+          "total": 3.4
+        },
+        {
+          "build": 9.7,
+          "raster": 1.1,
+          "total": 11.3
+        },
+        {
+          "build": 5.5,
+          "raster": 2.1,
+          "total": 17.3
+        },
+        {
+          "build": 7.4,
+          "raster": 1.4,
+          "total": 9.6
+        },
+        {
+          "build": 7.6,
+          "raster": 1.5,
+          "total": 10.2
+        },
+        {
+          "build": 15,
+          "raster": 1.6,
+          "total": 18.2
+        },
+        {
+          "build": 5.1,
+          "raster": 1.4,
+          "total": 7.5
+        },
+        {
+          "build": 5.9,
+          "raster": 1.2,
+          "total": 8.1
+        },
+        {
+          "build": 5.5,
+          "raster": 1.1,
+          "total": 7
+        },
+        {
+          "build": 2.8,
+          "raster": 1.3,
+          "total": 4.9
+        },
+        {
+          "build": 2,
+          "raster": 0.9,
+          "total": 3.2
+        },
+        {
+          "build": 1.7,
+          "raster": 1.2,
+          "total": 3.4
+        },
+        {
+          "build": 3.1,
+          "raster": 1.5,
+          "total": 5
+        },
+        {
+          "build": 8.3,
+          "raster": 0.9,
+          "total": 10.2
+        },
+        {
+          "build": 7.9,
+          "raster": 2.6,
+          "total": 11.3
+        },
+        {
+          "build": 14.2,
+          "raster": 2.8,
+          "total": 17.9
+        },
+        {
+          "build": 7.7,
+          "raster": 1.1,
+          "total": 9.6
+        },
+        {
+          "build": 11.4,
+          "raster": 1,
+          "total": 13
+        },
+        {
+          "build": 5.7,
+          "raster": 1.2,
+          "total": 7.9
+        },
+        {
+          "build": 4.5,
+          "raster": 0.9,
+          "total": 5.9
+        },
+        {
+          "build": 6,
+          "raster": 1.2,
+          "total": 7.5
+        },
+        {
+          "build": 3.1,
+          "raster": 1.2,
+          "total": 5.1
+        },
+        {
+          "build": 1.9,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.5,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.9,
+          "raster": 0.9,
+          "total": 3.2
+        },
+        {
+          "build": 1.2,
+          "raster": 1.2,
+          "total": 3.3
+        },
+        {
+          "build": 1.7,
+          "raster": 1,
+          "total": 3.2
+        },
+        {
+          "build": 1.6,
+          "raster": 0.9,
+          "total": 3
+        },
+        {
+          "build": 2.1,
+          "raster": 1.1,
+          "total": 3.5
+        },
+        {
+          "build": 1.4,
+          "raster": 1.1,
+          "total": 2.8
+        },
+        {
+          "build": 1.9,
+          "raster": 1.8,
+          "total": 4.6
+        },
+        {
+          "build": 1.1,
+          "raster": 1.1,
+          "total": 2.6
+        },
+        {
+          "build": 1.6,
+          "raster": 1.1,
+          "total": 4.1
+        },
+        {
+          "build": 1.9,
+          "raster": 1,
+          "total": 3.3
+        },
+        {
+          "build": 1.9,
+          "raster": 1.2,
+          "total": 3.5
+        },
+        {
+          "build": 1.8,
+          "raster": 1.5,
+          "total": 4
+        },
+        {
+          "build": 1.9,
+          "raster": 1,
+          "total": 3.4
+        },
+        {
+          "build": 2.2,
+          "raster": 1.3,
+          "total": 3.9
+        },
+        {
+          "build": 2.2,
+          "raster": 1,
+          "total": 3.6
+        },
+        {
+          "build": 1.8,
+          "raster": 1,
+          "total": 3.1
+        },
+        {
+          "build": 1.4,
+          "raster": 1.3,
+          "total": 3.1
+        },
+        {
+          "build": 1.2,
+          "raster": 1.1,
+          "total": 2.7
+        },
+        {
+          "build": 3,
+          "raster": 1.2,
+          "total": 4.5
+        }
+      ],
+      "label": "after",
+      "phase": "scroll2"
+    }
+  },
+  "console": [
+    "[open] http://127.0.0.1:8080/",
+    "[console:debug] Injecting <script> tag. Using callback.",
+    "[console:log] PERF_BOOT label=after",
+    "[console:log] PERF_READY_LIST requests=1",
+    "[screenshot] after-app.png",
+    "[console:log] PERF_COLD_START {\"frame_count\":230,\"avg_build_ms\":3.14,\"avg_raster_ms\":2.39,\"avg_total_ms\":6.31,\"p90_build_ms\":4.3,\"p90_raster_ms\":2.4,\"max_build_ms\":93.1,\"max_raster_ms\":90.1,\"jank_frames\":8,\"yellow_frames\":4,\"red_frames\":4,\"samples\":[{\"build\":4.9,\"raster\":90.1,\"total\":116.1},{\"build\":93.1,\"raster\":25.3,\"total\":121},{\"build\":17.6,\"raster\":1.2,\"total\":19.6},{\"build\":3,\"raster\":1.1,\"total\":4.7},{\"build\":2.5,\"raster\":1.2,\"total\":4.4},{\"build\":2,\"raster\":1.9,\"total\":4.8},{\"build\":2.7,\"raster\":1.2,\"total\":4.7},{\"build\":2.7,\"raster\":1.5,\"total\":4.9},{\"build\":4.3,\"raster\":1.3,\"total\":6.5},{\"build\":3.1,\"raster\":1.8,\"total\":11.6},{\"build\":4.9,\"raster\":14.7,\"total\":20.5},{\"build\":3,\"raster\":1.3,\"total\":5},{\"build\":2.6,\"raster\":1.1,\"total\":5.6},{\"build\":2.3,\"raster\":1,\"total\":3.8},{\"build\":2.2,\"raster\":2.2,\"total\":5.2},{\"build\":2.2,\"raster\":1.5,\"total\":5.1},{\"build\":2.3,\"raster\":1.4,\"total\":4.2},{\"build\":2.5,\"raster\":1,\"total\":4.2},{\"build\":2.8,\"raster\":1.1,\"total\":4.5},{\"build\":1.9,\"raster\":1.2,\"total\":4},{\"build\":2.2,\"raster\":1.2,\"total\":4},{\"build\":2,\"raster\":2.2,\"total\":5},{\"build\":1.8,\"raster\":1.6,\"total\":3.9},{\"build\":2.5,\"raster\":1.3,\"total\":4.3},{\"build\":1.5,\"raster\":1.2,\"total\":3.4},{\"build\":1.7,\"raster\":1.1,\"total\":3.4},{\"build\":2.2,\"raster\":1.1,\"total\":3.9},{\"build\":2.1,\"raster\":1.1,\"total\":3.9},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.7,\"raster\":1.1,\"total\":3.2},{\"build\":1.7,\"raster\":1,\"total\":3.3},{\"build\":2.2,\"raster\":1.3,\"total\":3.9},{\"build\":1.7,\"raster\":1.3,\"total\":4.1},{\"build\":2.1,\"raster\":1.7,\"total\":4.3},{\"build\":1.3,\"raster\":1.8,\"total\":3.6},{\"build\":2.2,\"raster\":1.1,\"total\":4},{\"build\":2.5,\"raster\":1.1,\"total\":4.1},{\"build\":2.1,\"raster\":1.2,\"total\":3.7},{\"build\":1.9,\"raster\":1.4,\"total\":4.1},{\"build\":2.1,\"raster\":1.5,\"total\":4.3},{\"build\":2,\"raster\":1.2,\"total\":3.7},{\"build\":1.6,\"raster\":1.6,\"total\":3.8},{\"build\":2.2,\"raster\":0.9,\"total\":3.6},{\"build\":1.9,\"raster\":1.1,\"total\":3.5},{\"build\":2,\"raster\":1.1,\"total\":3.8},{\"build\":2.4,\"raster\":1.1,\"total\":4.1},{\"build\":1.7,\"raster\":1.1,\"total\":3.2},{\"build\":1.8,\"raster\":2,\"total\":4.3},{\"build\":1.8,\"raster\":1.3,\"total\":3.6},{\"build\":1.7,\"raster\":1.1,\"total\":3.2},{\"build\":2,\"raster\":0.9,\"total\":3.2},{\"build\":1.8,\"raster\":1.2,\"total\":3.8},{\"build\":1.7,\"raster\":1,\"total\":3.1},{\"build\":1.6,\"raster\":1.1,\"total\":3.2},{\"build\":4.6,\"raster\":1.1,\"total\":6.1},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":3,\"raster\":1.9,\"total\":5.5},{\"build\":1.2,\"raster\":1.6,\"total\":3.1},{\"build\":1.8,\"raster\":1.1,\"total\":3.4},{\"build\":1.5,\"raster\":0.8,\"total\":2.7},{\"build\":1.3,\"raster\":0.7,\"total\":2.4},{\"build\":1.7,\"raster\":1,\"total\":3.1},{\"build\":1.4,\"raster\":0.8,\"total\":2.6},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.8,\"raster\":1,\"total\":3.4},{\"build\":1.5,\"raster\":1,\"total\":2.8},{\"build\":1.6,\"raster\":0.8,\"total\":2.8},{\"build\":1.3,\"raster\":0.7,\"total\":2.6},{\"build\":1.6,\"raster\":0.7,\"total\":2.8},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.9,\"raster\":0.9,\"total\":3.3},{\"build\":1.6,\"raster\":1,\"total\":3.3},{\"build\":1.7,\"raster\":1.3,\"total\":3.9},{\"build\":1.6,\"raster\":1.9,\"total\":3.9},{\"build\":1.8,\"raster\":1,\"total\":3.4},{\"build\":1.9,\"raster\":0.8,\"total\":3.2},{\"build\":1.3,\"raster\":1,\"total\":3.1},{\"build\":1.2,\"raster\":1.1,\"total\":3},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":1.4,\"raster\":0.8,\"total\":2.5},{\"build\":1.5,\"raster\":0.7,\"total\":2.7},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":2.5,\"raster\":1,\"total\":4},{\"build\":2.2,\"raster\":1,\"total\":3.8},{\"build\":1.6,\"raster\":0.8,\"total\":2.8},{\"build\":1.4,\"raster\":0.7,\"total\":2.5},{\"build\":1.3,\"raster\":1,\"total\":2.6},{\"build\":1.3,\"raster\":1,\"total\":2.7},{\"build\":1.4,\"raster\":0.7,\"total\":2.6},{\"build\":1.5,\"raster\":0.8,\"total\":2.7},{\"build\":1.9,\"raster\":1.4,\"total\":3.9},{\"build\":2.2,\"raster\":2.4,\"total\":5.3},{\"build\":1.7,\"raster\":1.1,\"total\":3.1},{\"build\":1.8,\"raster\":1.1,\"total\":3.3},{\"build\":1.6,\"raster\":0.8,\"total\":2.8},{\"build\":1.6,\"raster\":0.6,\"total\":2.5},{\"build\":1.3,\"raster\":0.9,\"total\":2.6},{\"build\":1.3,\"raster\":0.6,\"total\":2.2},{\"build\":1.2,\"raster\":0.7,\"total\":2.4},{\"build\":1.1,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":0.7,\"total\":2.5},{\"build\":1.9,\"raster\":1.1,\"total\":3.5},{\"build\":1.9,\"raster\":1.5,\"total\":3.9},{\"build\":1.7,\"raster\":1.1,\"total\":3.3},{\"build\":1.1,\"raster\":0.7,\"total\":2.2},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":1.3,\"raster\":0.7,\"total\":2.3},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":2,\"raster\":1.1,\"total\":3.7},{\"build\":2,\"raster\":1.1,\"total\":3.6},{\"build\":1.4,\"raster\":0.7,\"total\":2.3},{\"build\":1.2,\"raster\":0.8,\"total\":2.6},{\"build\":3.6,\"raster\":1,\"total\":4.9},{\"build\":1.4,\"raster\":0.8,\"total\":2.6},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":2.1,\"raster\":1.2,\"total\":3.8},{\"build\":1.8,\"raster\":2,\"total\":4.3},{\"build\":1.6,\"raster\":1.4,\"total\":3.3},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.4,\"raster\":0.9,\"total\":2.6},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":2.5,\"raster\":0.8,\"total\":3.7},{\"build\":1.8,\"raster\":1.2,\"total\":3.5},{\"build\":2.3,\"raster\":1.2,\"total\":4.2},{\"build\":1.5,\"raster\":1.7,\"total\":3.7},{\"build\":1.2,\"raster\":0.8,\"total\":2.3},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":1.8,\"raster\":0.8,\"total\":3.4},{\"build\":1.6,\"raster\":1,\"total\":3.2},{\"build\":1.3,\"raster\":1.1,\"total\":2.9},{\"build\":3.1,\"raster\":1.4,\"total\":5.4},{\"build\":3.7,\"raster\":1.1,\"total\":5.5},{\"build\":2.5,\"raster\":1.7,\"total\":4.9},{\"build\":2,\"raster\":3.6,\"total\":6.1},{\"build\":1.9,\"raster\":2.9,\"total\":5.4},{\"build\":2.1,\"raster\":0.8,\"total\":3.5},{\"build\":1.3,\"raster\":1.1,\"total\":3},{\"build\":1.9,\"raster\":0.9,\"total\":3.3},{\"build\":1.7,\"raster\":1,\"total\":3.2},{\"build\":4.2,\"raster\":1.3,\"total\":5.9},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.4,\"raster\":0.9,\"total\":2.7},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.2,\"raster\":0.9,\"total\":2.7},{\"build\":2.1,\"raster\":1.3,\"total\":3.7},{\"build\":2.5,\"raster\":1,\"total\":4},{\"build\":7,\"raster\":1.9,\"total\":9.5},{\"build\":12.2,\"raster\":59.1,\"total\":72.3},{\"build\":14.9,\"raster\":2.3,\"total\":17.9},{\"build\":12.7,\"raster\":4.1,\"total\":20.7},{\"build\":13.5,\"raster\":4.5,\"total\":19.3},{\"build\":16.3,\"raster\":3.8,\"total\":21.1},{\"build\":17.5,\"raster\":2.9,\"total\":22},{\"build\":3.8,\"raster\":1.5,\"total\":13.2},{\"build\":2.6,\"raster\":1,\"total\":5.3},{\"build\":4.9,\"raster\":1.9,\"total\":7.4},{\"build\":1.7,\"raster\":1.5,\"total\":4.1},{\"build\":6.6,\"raster\":5.6,\"total\":13.3},{\"build\":3.4,\"raster\":1.2,\"total\":5.2},{\"build\":1.7,\"raster\":1.1,\"total\":3.3},{\"build\":3.2,\"raster\":35.5,\"total\":39},{\"build\":2.3,\"raster\":1.2,\"total\":4},{\"build\":1.5,\"raster\":1.6,\"total\":4.3},{\"build\":2.3,\"raster\":7,\"total\":9.9},{\"build\":4.6,\"raster\":4.1,\"total\":11.7},{\"build\":3.9,\"raster\":1.3,\"total\":5.7},{\"build\":2.2,\"raster\":1.2,\"total\":4},{\"build\":7,\"raster\":2.6,\"total\":10.1},{\"build\":10.3,\"raster\":2.4,\"total\":14.1},{\"build\":2.2,\"raster\":5.1,\"total\":8.5},{\"build\":4.1,\"raster\":1.4,\"total\":7},{\"build\":2.1,\"raster\":2.1,\"total\":5.2},{\"build\":3.6,\"raster\":1.2,\"total\":5.7},{\"build\":2.3,\"raster\":1.7,\"total\":4.4},{\"build\":9.1,\"raster\":1.4,\"total\":11.6},{\"build\":2.5,\"raster\":1.9,\"total\":5.2},{\"build\":2.2,\"raster\":2.9,\"total\":5.5},{\"build\":5.3,\"raster\":2.2,\"total\":8},{\"build\":3.4,\"raster\":2.4,\"total\":6.1},{\"build\":4.3,\"raster\":3,\"total\":8.1},{\"build\":22,\"raster\":2.6,\"total\":27.9},{\"build\":12.5,\"raster\":2.3,\"total\":15.3},{\"build\":1.3,\"raster\":0.6,\"total\":2.1},{\"build\":2.7,\"raster\":20.9,\"total\":24},{\"build\":2.6,\"raster\":2.9,\"total\":5.9},{\"build\":7.3,\"raster\":3.3,\"total\":14.3},{\"build\":2.2,\"raster\":1,\"total\":3.5},{\"build\":2.3,\"raster\":1,\"total\":3.6},{\"build\":1.9,\"raster\":0.9,\"total\":3.6},{\"build\":3.7,\"raster\":2,\"total\":6.3},{\"build\":2.1,\"raster\":1.1,\"total\":3.7},{\"build\":2.1,\"raster\":0.9,\"total\":3.3},{\"build\":2.2,\"raster\":1,\"total\":3.5},{\"build\":2.3,\"raster\":1,\"total\":3.7},{\"build\":2,\"raster\":1,\"total\":3.6},{\"build\":2.5,\"raster\":1,\"total\":4},{\"build\":2.2,\"raster\":2.1,\"total\":4.7},{\"build\":2,\"raster\":1.7,\"total\":4.2},{\"build\":2.2,\"raster\":0.9,\"total\":3.6},{\"build\":2.4,\"raster\":0.9,\"total\":3.6},{\"build\":2.5,\"raster\":0.9,\"total\":4.4},{\"build\":1.6,\"raster\":1.6,\"total\":4.2},{\"build\":2.4,\"raster\":1.1,\"total\":3.9},{\"build\":1.9,\"raster\":0.8,\"total\":2.9},{\"build\":2.1,\"raster\":1,\"total\":3.4},{\"build\":2.4,\"raster\":0.9,\"total\":3.8},{\"build\":2.1,\"raster\":1.1,\"total\":3.7},{\"build\":1.9,\"raster\":1.2,\"total\":3.9},{\"build\":1.7,\"raster\":1,\"total\":3.3},{\"build\":2.2,\"raster\":1,\"total\":3.6},{\"build\":2.3,\"raster\":1.2,\"total\":4.1},{\"build\":1.4,\"raster\":1.4,\"total\":3.2},{\"build\":2,\"raster\":1.1,\"total\":4.2},{\"build\":1.3,\"raster\":1.5,\"total\":3.4},{\"build\":2.7,\"raster\":1,\"total\":4},{\"build\":1.8,\"raster\":0.9,\"total\":3.3},{\"build\":1.8,\"raster\":1,\"total\":3.4},{\"build\":1.6,\"raster\":0.8,\"total\":2.7},{\"build\":1.8,\"raster\":1.1,\"total\":3.2},{\"build\":1.2,\"raster\":1,\"total\":3},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":1.2,\"raster\":1.3,\"total\":2.9},{\"build\":1.9,\"raster\":0.8,\"total\":3.3},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.6,\"raster\":1.1,\"total\":3}],\"label\":\"after\",\"phase\":\"cold_start\",\"requests\":1}",
+    "[console:log] PERF_WARMUP_DONE requests=1",
+    "[console:log] PERF_CHECKPOINT_SCROLLED",
+    "[screenshot] after-scrolled.png",
+    "[console:log] PERF_CHECKPOINT_DETAIL",
+    "[screenshot] after-detail.png",
+    "[console:log] PERF_RESULT {\"frame_count\":317,\"avg_build_ms\":3.73,\"avg_raster_ms\":1.18,\"avg_total_ms\":5.64,\"p90_build_ms\":8.2,\"p90_raster_ms\":1.6,\"max_build_ms\":19.6,\"max_raster_ms\":3.1,\"jank_frames\":4,\"yellow_frames\":4,\"red_frames\":0,\"samples\":[{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":3,\"raster\":1,\"total\":4.4},{\"build\":1.4,\"raster\":0.7,\"total\":2.5},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.2,\"raster\":0.9,\"total\":2.6},{\"build\":1.5,\"raster\":0.7,\"total\":2.4},{\"build\":5.8,\"raster\":1.1,\"total\":7.1},{\"build\":7.9,\"raster\":0.9,\"total\":9.1},{\"build\":7.7,\"raster\":1.6,\"total\":10.4},{\"build\":8.5,\"raster\":1.4,\"total\":11},{\"build\":19.6,\"raster\":1.6,\"total\":22.1},{\"build\":7.3,\"raster\":1.6,\"total\":9.7},{\"build\":7.3,\"raster\":1.8,\"total\":10.1},{\"build\":5.5,\"raster\":1.4,\"total\":8.1},{\"build\":6.8,\"raster\":1.7,\"total\":9},{\"build\":4.8,\"raster\":1.4,\"total\":15.5},{\"build\":3.1,\"raster\":1.5,\"total\":5.4},{\"build\":3.5,\"raster\":1.2,\"total\":5.1},{\"build\":11.2,\"raster\":1.7,\"total\":13.8},{\"build\":6.1,\"raster\":1.4,\"total\":8.6},{\"build\":11.3,\"raster\":1.2,\"total\":13.4},{\"build\":8,\"raster\":1.4,\"total\":10.7},{\"build\":5.9,\"raster\":1,\"total\":7.7},{\"build\":9.2,\"raster\":1.3,\"total\":11.9},{\"build\":7.8,\"raster\":1.2,\"total\":10.4},{\"build\":6.4,\"raster\":1.3,\"total\":9},{\"build\":3.6,\"raster\":1.4,\"total\":5.6},{\"build\":8.8,\"raster\":1.2,\"total\":15.8},{\"build\":2.4,\"raster\":1.8,\"total\":5.2},{\"build\":1.3,\"raster\":1.3,\"total\":3.9},{\"build\":9.2,\"raster\":1.2,\"total\":11.8},{\"build\":7.4,\"raster\":1.4,\"total\":9.6},{\"build\":8.6,\"raster\":1.4,\"total\":11},{\"build\":8.5,\"raster\":1.1,\"total\":10.3},{\"build\":5.7,\"raster\":1.1,\"total\":7.6},{\"build\":10,\"raster\":1,\"total\":11.6},{\"build\":4.7,\"raster\":1.4,\"total\":7.7},{\"build\":4.9,\"raster\":1.3,\"total\":7},{\"build\":2.1,\"raster\":1.4,\"total\":10.8},{\"build\":2.3,\"raster\":2.2,\"total\":5.7},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":10.6,\"raster\":1.2,\"total\":12.9},{\"build\":7.4,\"raster\":1.1,\"total\":10},{\"build\":11.1,\"raster\":1.3,\"total\":13.3},{\"build\":10.3,\"raster\":2.3,\"total\":14.2},{\"build\":17.4,\"raster\":1.2,\"total\":20.8},{\"build\":6.3,\"raster\":1.2,\"total\":8.5},{\"build\":1.9,\"raster\":3.1,\"total\":11.2},{\"build\":2.2,\"raster\":1.4,\"total\":4.7},{\"build\":2.3,\"raster\":1.2,\"total\":4.2},{\"build\":11,\"raster\":1.4,\"total\":13.7},{\"build\":6.4,\"raster\":1.2,\"total\":8.9},{\"build\":8.2,\"raster\":1.2,\"total\":10.4},{\"build\":17.3,\"raster\":2.3,\"total\":20.9},{\"build\":12.1,\"raster\":1.4,\"total\":14.7},{\"build\":13.5,\"raster\":1.3,\"total\":15.9},{\"build\":4.7,\"raster\":1.2,\"total\":6.4},{\"build\":3.6,\"raster\":1.8,\"total\":6.4},{\"build\":1.6,\"raster\":1.3,\"total\":7.9},{\"build\":1.3,\"raster\":1.2,\"total\":3.3},{\"build\":10.7,\"raster\":1.3,\"total\":13},{\"build\":9,\"raster\":0.9,\"total\":10.9},{\"build\":5.7,\"raster\":1.6,\"total\":8.2},{\"build\":5.7,\"raster\":1.4,\"total\":8.1},{\"build\":8.5,\"raster\":1.1,\"total\":10.2},{\"build\":5.2,\"raster\":1,\"total\":6.9},{\"build\":6.3,\"raster\":1.6,\"total\":9.1},{\"build\":6.2,\"raster\":0.9,\"total\":7.7},{\"build\":3.9,\"raster\":1.1,\"total\":5.4},{\"build\":2.7,\"raster\":1.4,\"total\":4.9},{\"build\":1.7,\"raster\":1.2,\"total\":3.5},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":6.8,\"raster\":0.9,\"total\":8.3},{\"build\":7.1,\"raster\":1.4,\"total\":9.7},{\"build\":8,\"raster\":1.2,\"total\":9.9},{\"build\":7.7,\"raster\":1.2,\"total\":9.5},{\"build\":8.6,\"raster\":1.5,\"total\":10.9},{\"build\":6.8,\"raster\":1.3,\"total\":8.9},{\"build\":5.4,\"raster\":0.7,\"total\":6.9},{\"build\":3.9,\"raster\":0.7,\"total\":5.1},{\"build\":2.3,\"raster\":0.9,\"total\":3.9},{\"build\":4.1,\"raster\":0.8,\"total\":5.3},{\"build\":1.9,\"raster\":1.1,\"total\":3.6},{\"build\":1.4,\"raster\":1.4,\"total\":3.1},{\"build\":5.1,\"raster\":1.2,\"total\":7.2},{\"build\":7.2,\"raster\":1.1,\"total\":8.9},{\"build\":5.3,\"raster\":1.2,\"total\":7.2},{\"build\":5.2,\"raster\":1.1,\"total\":7.1},{\"build\":8.1,\"raster\":1.2,\"total\":9.9},{\"build\":5.3,\"raster\":1.2,\"total\":7.1},{\"build\":5.6,\"raster\":1.3,\"total\":7.5},{\"build\":3.2,\"raster\":1.2,\"total\":5.9},{\"build\":4.8,\"raster\":1.5,\"total\":7.3},{\"build\":3.6,\"raster\":1.2,\"total\":5.1},{\"build\":2.1,\"raster\":1.5,\"total\":4.5},{\"build\":1.6,\"raster\":1.1,\"total\":3.3},{\"build\":1.4,\"raster\":1.6,\"total\":3.4},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":1.9,\"raster\":1.2,\"total\":3.4},{\"build\":1.9,\"raster\":1.6,\"total\":4.1},{\"build\":2.1,\"raster\":1.3,\"total\":3.9},{\"build\":1.8,\"raster\":1,\"total\":3.3},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.8,\"raster\":0.9,\"total\":3},{\"build\":1.9,\"raster\":1.1,\"total\":3.5},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.5,\"raster\":1,\"total\":3},{\"build\":1.6,\"raster\":0.8,\"total\":2.7},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.7,\"total\":2.4},{\"build\":2.1,\"raster\":1.6,\"total\":4.2},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.4,\"raster\":0.9,\"total\":2.6},{\"build\":2.4,\"raster\":0.8,\"total\":3.4},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":2,\"raster\":1,\"total\":3.4},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.6},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":1,\"total\":2.8},{\"build\":1.2,\"raster\":1.1,\"total\":2.6},{\"build\":1.5,\"raster\":1,\"total\":2.8},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.8,\"raster\":0.9,\"total\":3},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":2.2,\"raster\":1.2,\"total\":3.7},{\"build\":2.5,\"raster\":0.9,\"total\":3.7},{\"build\":2,\"raster\":1,\"total\":3.3},{\"build\":1.8,\"raster\":0.9,\"total\":3.2},{\"build\":2.2,\"raster\":1,\"total\":3.5},{\"build\":2.2,\"raster\":0.9,\"total\":3.4},{\"build\":1.8,\"raster\":1,\"total\":3.2},{\"build\":1.9,\"raster\":0.9,\"total\":3.3},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.5,\"raster\":1.1,\"total\":3.1},{\"build\":2,\"raster\":1.2,\"total\":3.5},{\"build\":2,\"raster\":1,\"total\":3.4},{\"build\":2.4,\"raster\":1.1,\"total\":3.9},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":1.4,\"raster\":0.9,\"total\":2.7},{\"build\":1.7,\"raster\":0.6,\"total\":2.7},{\"build\":2.1,\"raster\":1.1,\"total\":3.6},{\"build\":1.9,\"raster\":0.7,\"total\":3},{\"build\":1.5,\"raster\":1.3,\"total\":3.1},{\"build\":1.4,\"raster\":1,\"total\":2.8},{\"build\":16.9,\"raster\":2.1,\"total\":21.1},{\"build\":3,\"raster\":0.7,\"total\":4.3},{\"build\":3,\"raster\":0.6,\"total\":3.8},{\"build\":2.3,\"raster\":0.7,\"total\":3.3},{\"build\":4,\"raster\":2.4,\"total\":8.3},{\"build\":2,\"raster\":1,\"total\":3.5},{\"build\":2.4,\"raster\":1,\"total\":3.9},{\"build\":1.7,\"raster\":0.9,\"total\":3.3},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.8,\"raster\":1.3,\"total\":3.5},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":1.6,\"raster\":1.2,\"total\":3.2},{\"build\":1.4,\"raster\":0.8,\"total\":2.4},{\"build\":1.4,\"raster\":0.8,\"total\":2.5},{\"build\":1.4,\"raster\":0.7,\"total\":2.3},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.4,\"raster\":0.6,\"total\":2.3},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.4,\"raster\":0.9,\"total\":2.6},{\"build\":1.9,\"raster\":1.1,\"total\":3.3},{\"build\":1.7,\"raster\":1.1,\"total\":3.4},{\"build\":2,\"raster\":1.8,\"total\":4.6},{\"build\":1.5,\"raster\":1.1,\"total\":3.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.1,\"raster\":1.1,\"total\":2.8},{\"build\":1.1,\"raster\":1.1,\"total\":2.5},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.5,\"raster\":1.1,\"total\":2.9},{\"build\":1.5,\"raster\":0.8,\"total\":2.7},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":1.6,\"raster\":1.1,\"total\":3.2},{\"build\":2,\"raster\":1.4,\"total\":4},{\"build\":1.9,\"raster\":1.6,\"total\":4},{\"build\":1.8,\"raster\":1.2,\"total\":3.5},{\"build\":1.7,\"raster\":0.9,\"total\":2.9},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":0.8,\"total\":2.9},{\"build\":2.8,\"raster\":0.9,\"total\":4.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.7,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":1.3,\"total\":3.4},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.3,\"raster\":1.3,\"total\":2.9},{\"build\":2.1,\"raster\":1.3,\"total\":4},{\"build\":1.4,\"raster\":1.1,\"total\":2.9},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.8,\"raster\":1,\"total\":3.3},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.7,\"raster\":1.1,\"total\":3.2},{\"build\":1.1,\"raster\":1.2,\"total\":2.6},{\"build\":1.6,\"raster\":1.2,\"total\":3.2},{\"build\":1.7,\"raster\":1.2,\"total\":3.5},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":1.8,\"raster\":2.2,\"total\":4.5},{\"build\":2.5,\"raster\":1.4,\"total\":4.3},{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.7,\"raster\":0.8,\"total\":2.7},{\"build\":1.9,\"raster\":0.8,\"total\":3},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.6,\"raster\":0.8,\"total\":2.8},{\"build\":1.6,\"raster\":1.3,\"total\":3.2},{\"build\":1.8,\"raster\":0.7,\"total\":3},{\"build\":10.1,\"raster\":0.8,\"total\":11.5},{\"build\":2.2,\"raster\":1.4,\"total\":4.2},{\"build\":1.8,\"raster\":0.9,\"total\":3.2},{\"build\":1.9,\"raster\":1.3,\"total\":3.6},{\"build\":1.8,\"raster\":1.1,\"total\":3.4},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":1.7,\"total\":4},{\"build\":1.9,\"raster\":1.8,\"total\":4.3},{\"build\":1.2,\"raster\":1,\"total\":2.6},{\"build\":2.2,\"raster\":1.1,\"total\":3.7},{\"build\":2,\"raster\":0.9,\"total\":3.3},{\"build\":1.1,\"raster\":1.6,\"total\":3.1},{\"build\":1.8,\"raster\":1.2,\"total\":3.3},{\"build\":1.7,\"raster\":1.1,\"total\":3.4},{\"build\":2.1,\"raster\":1.3,\"total\":3.9},{\"build\":1.4,\"raster\":1.4,\"total\":3.2},{\"build\":1.7,\"raster\":0.9,\"total\":3.2},{\"build\":1.9,\"raster\":1,\"total\":3.4},{\"build\":1.7,\"raster\":1.7,\"total\":4.2},{\"build\":1.3,\"raster\":0.9,\"total\":2.6},{\"build\":2.1,\"raster\":1.8,\"total\":4.4},{\"build\":2.4,\"raster\":1.3,\"total\":4.1},{\"build\":1.7,\"raster\":1.2,\"total\":3.3},{\"build\":1.4,\"raster\":1.4,\"total\":3.2},{\"build\":1.1,\"raster\":0.9,\"total\":2.6},{\"build\":7.4,\"raster\":1.1,\"total\":9.1},{\"build\":5.8,\"raster\":1.3,\"total\":8},{\"build\":7.9,\"raster\":1.6,\"total\":10.3},{\"build\":7.1,\"raster\":1.4,\"total\":9.5},{\"build\":5.4,\"raster\":1.7,\"total\":9},{\"build\":6.3,\"raster\":1,\"total\":8.2},{\"build\":8.5,\"raster\":1.2,\"total\":10.5},{\"build\":6.7,\"raster\":1.6,\"total\":9.4},{\"build\":2.6,\"raster\":1.1,\"total\":4},{\"build\":3.7,\"raster\":0.8,\"total\":4.8},{\"build\":1.8,\"raster\":1,\"total\":3.7},{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":5.7,\"raster\":1.3,\"total\":8},{\"build\":6.9,\"raster\":1.7,\"total\":9.4},{\"build\":6.1,\"raster\":1.5,\"total\":8.9},{\"build\":10.9,\"raster\":1.2,\"total\":12.9},{\"build\":6.2,\"raster\":1.8,\"total\":9.3},{\"build\":5.7,\"raster\":1.2,\"total\":7.8},{\"build\":6.2,\"raster\":1.2,\"total\":7.9},{\"build\":6.1,\"raster\":1.2,\"total\":8.2},{\"build\":2.4,\"raster\":0.9,\"total\":3.9},{\"build\":1.5,\"raster\":1.2,\"total\":3.3},{\"build\":2.4,\"raster\":1.3,\"total\":4.4},{\"build\":2.1,\"raster\":0.9,\"total\":3.4},{\"build\":9.7,\"raster\":1.1,\"total\":11.3},{\"build\":5.5,\"raster\":2.1,\"total\":17.3},{\"build\":7.4,\"raster\":1.4,\"total\":9.6},{\"build\":7.6,\"raster\":1.5,\"total\":10.2},{\"build\":15,\"raster\":1.6,\"total\":18.2},{\"build\":5.1,\"raster\":1.4,\"total\":7.5},{\"build\":5.9,\"raster\":1.2,\"total\":8.1},{\"build\":5.5,\"raster\":1.1,\"total\":7},{\"build\":2.8,\"raster\":1.3,\"total\":4.9},{\"build\":2,\"raster\":0.9,\"total\":3.2},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":3.1,\"raster\":1.5,\"total\":5},{\"build\":8.3,\"raster\":0.9,\"total\":10.2},{\"build\":7.9,\"raster\":2.6,\"total\":11.3},{\"build\":14.2,\"raster\":2.8,\"total\":17.9},{\"build\":7.7,\"raster\":1.1,\"total\":9.6},{\"build\":11.4,\"raster\":1,\"total\":13},{\"build\":5.7,\"raster\":1.2,\"total\":7.9},{\"build\":4.5,\"raster\":0.9,\"total\":5.9},{\"build\":6,\"raster\":1.2,\"total\":7.5},{\"build\":3.1,\"raster\":1.2,\"total\":5.1},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.5,\"raster\":1,\"total\":3.3},{\"build\":1.9,\"raster\":0.9,\"total\":3.2},{\"build\":1.2,\"raster\":1.2,\"total\":3.3},{\"build\":1.7,\"raster\":1,\"total\":3.2},{\"build\":1.6,\"raster\":0.9,\"total\":3},{\"build\":2.1,\"raster\":1.1,\"total\":3.5},{\"build\":1.4,\"raster\":1.1,\"total\":2.8},{\"build\":1.9,\"raster\":1.8,\"total\":4.6},{\"build\":1.1,\"raster\":1.1,\"total\":2.6},{\"build\":1.6,\"raster\":1.1,\"total\":4.1},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":1.8,\"raster\":1.5,\"total\":4},{\"build\":1.9,\"raster\":1,\"total\":3.4},{\"build\":2.2,\"raster\":1.3,\"total\":3.9},{\"build\":2.2,\"raster\":1,\"total\":3.6},{\"build\":1.8,\"raster\":1,\"total\":3.1},{\"build\":1.4,\"raster\":1.3,\"total\":3.1},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":3,\"raster\":1.2,\"total\":4.5}],\"label\":\"after\",\"phase\":\"steady_state\",\"requests\":1,\"total_requests\":2}",
+    "[console:log] PERF_PHASE {\"frame_count\":147,\"avg_build_ms\":4.58,\"avg_raster_ms\":1.2,\"avg_total_ms\":6.66,\"p90_build_ms\":9.2,\"p90_raster_ms\":1.6,\"max_build_ms\":19.6,\"max_raster_ms\":3.1,\"jank_frames\":3,\"yellow_frames\":3,\"red_frames\":0,\"samples\":[{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":3,\"raster\":1,\"total\":4.4},{\"build\":1.4,\"raster\":0.7,\"total\":2.5},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.2,\"raster\":0.9,\"total\":2.6},{\"build\":1.5,\"raster\":0.7,\"total\":2.4},{\"build\":5.8,\"raster\":1.1,\"total\":7.1},{\"build\":7.9,\"raster\":0.9,\"total\":9.1},{\"build\":7.7,\"raster\":1.6,\"total\":10.4},{\"build\":8.5,\"raster\":1.4,\"total\":11},{\"build\":19.6,\"raster\":1.6,\"total\":22.1},{\"build\":7.3,\"raster\":1.6,\"total\":9.7},{\"build\":7.3,\"raster\":1.8,\"total\":10.1},{\"build\":5.5,\"raster\":1.4,\"total\":8.1},{\"build\":6.8,\"raster\":1.7,\"total\":9},{\"build\":4.8,\"raster\":1.4,\"total\":15.5},{\"build\":3.1,\"raster\":1.5,\"total\":5.4},{\"build\":3.5,\"raster\":1.2,\"total\":5.1},{\"build\":11.2,\"raster\":1.7,\"total\":13.8},{\"build\":6.1,\"raster\":1.4,\"total\":8.6},{\"build\":11.3,\"raster\":1.2,\"total\":13.4},{\"build\":8,\"raster\":1.4,\"total\":10.7},{\"build\":5.9,\"raster\":1,\"total\":7.7},{\"build\":9.2,\"raster\":1.3,\"total\":11.9},{\"build\":7.8,\"raster\":1.2,\"total\":10.4},{\"build\":6.4,\"raster\":1.3,\"total\":9},{\"build\":3.6,\"raster\":1.4,\"total\":5.6},{\"build\":8.8,\"raster\":1.2,\"total\":15.8},{\"build\":2.4,\"raster\":1.8,\"total\":5.2},{\"build\":1.3,\"raster\":1.3,\"total\":3.9},{\"build\":9.2,\"raster\":1.2,\"total\":11.8},{\"build\":7.4,\"raster\":1.4,\"total\":9.6},{\"build\":8.6,\"raster\":1.4,\"total\":11},{\"build\":8.5,\"raster\":1.1,\"total\":10.3},{\"build\":5.7,\"raster\":1.1,\"total\":7.6},{\"build\":10,\"raster\":1,\"total\":11.6},{\"build\":4.7,\"raster\":1.4,\"total\":7.7},{\"build\":4.9,\"raster\":1.3,\"total\":7},{\"build\":2.1,\"raster\":1.4,\"total\":10.8},{\"build\":2.3,\"raster\":2.2,\"total\":5.7},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":10.6,\"raster\":1.2,\"total\":12.9},{\"build\":7.4,\"raster\":1.1,\"total\":10},{\"build\":11.1,\"raster\":1.3,\"total\":13.3},{\"build\":10.3,\"raster\":2.3,\"total\":14.2},{\"build\":17.4,\"raster\":1.2,\"total\":20.8},{\"build\":6.3,\"raster\":1.2,\"total\":8.5},{\"build\":1.9,\"raster\":3.1,\"total\":11.2},{\"build\":2.2,\"raster\":1.4,\"total\":4.7},{\"build\":2.3,\"raster\":1.2,\"total\":4.2},{\"build\":11,\"raster\":1.4,\"total\":13.7},{\"build\":6.4,\"raster\":1.2,\"total\":8.9},{\"build\":8.2,\"raster\":1.2,\"total\":10.4},{\"build\":17.3,\"raster\":2.3,\"total\":20.9},{\"build\":12.1,\"raster\":1.4,\"total\":14.7},{\"build\":13.5,\"raster\":1.3,\"total\":15.9},{\"build\":4.7,\"raster\":1.2,\"total\":6.4},{\"build\":3.6,\"raster\":1.8,\"total\":6.4},{\"build\":1.6,\"raster\":1.3,\"total\":7.9},{\"build\":1.3,\"raster\":1.2,\"total\":3.3},{\"build\":10.7,\"raster\":1.3,\"total\":13},{\"build\":9,\"raster\":0.9,\"total\":10.9},{\"build\":5.7,\"raster\":1.6,\"total\":8.2},{\"build\":5.7,\"raster\":1.4,\"total\":8.1},{\"build\":8.5,\"raster\":1.1,\"total\":10.2},{\"build\":5.2,\"raster\":1,\"total\":6.9},{\"build\":6.3,\"raster\":1.6,\"total\":9.1},{\"build\":6.2,\"raster\":0.9,\"total\":7.7},{\"build\":3.9,\"raster\":1.1,\"total\":5.4},{\"build\":2.7,\"raster\":1.4,\"total\":4.9},{\"build\":1.7,\"raster\":1.2,\"total\":3.5},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":6.8,\"raster\":0.9,\"total\":8.3},{\"build\":7.1,\"raster\":1.4,\"total\":9.7},{\"build\":8,\"raster\":1.2,\"total\":9.9},{\"build\":7.7,\"raster\":1.2,\"total\":9.5},{\"build\":8.6,\"raster\":1.5,\"total\":10.9},{\"build\":6.8,\"raster\":1.3,\"total\":8.9},{\"build\":5.4,\"raster\":0.7,\"total\":6.9},{\"build\":3.9,\"raster\":0.7,\"total\":5.1},{\"build\":2.3,\"raster\":0.9,\"total\":3.9},{\"build\":4.1,\"raster\":0.8,\"total\":5.3},{\"build\":1.9,\"raster\":1.1,\"total\":3.6},{\"build\":1.4,\"raster\":1.4,\"total\":3.1},{\"build\":5.1,\"raster\":1.2,\"total\":7.2},{\"build\":7.2,\"raster\":1.1,\"total\":8.9},{\"build\":5.3,\"raster\":1.2,\"total\":7.2},{\"build\":5.2,\"raster\":1.1,\"total\":7.1},{\"build\":8.1,\"raster\":1.2,\"total\":9.9},{\"build\":5.3,\"raster\":1.2,\"total\":7.1},{\"build\":5.6,\"raster\":1.3,\"total\":7.5},{\"build\":3.2,\"raster\":1.2,\"total\":5.9},{\"build\":4.8,\"raster\":1.5,\"total\":7.3},{\"build\":3.6,\"raster\":1.2,\"total\":5.1},{\"build\":2.1,\"raster\":1.5,\"total\":4.5},{\"build\":1.6,\"raster\":1.1,\"total\":3.3},{\"build\":1.4,\"raster\":1.6,\"total\":3.4},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":1.9,\"raster\":1.2,\"total\":3.4},{\"build\":1.9,\"raster\":1.6,\"total\":4.1},{\"build\":2.1,\"raster\":1.3,\"total\":3.9},{\"build\":1.8,\"raster\":1,\"total\":3.3},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.8,\"raster\":0.9,\"total\":3},{\"build\":1.9,\"raster\":1.1,\"total\":3.5},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.5,\"raster\":1,\"total\":3},{\"build\":1.6,\"raster\":0.8,\"total\":2.7},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.7,\"total\":2.4},{\"build\":2.1,\"raster\":1.6,\"total\":4.2},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.4,\"raster\":0.9,\"total\":2.6},{\"build\":2.4,\"raster\":0.8,\"total\":3.4},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":2,\"raster\":1,\"total\":3.4},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":1,\"total\":3},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.6},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":1,\"total\":2.8},{\"build\":1.2,\"raster\":1.1,\"total\":2.6},{\"build\":1.5,\"raster\":1,\"total\":2.8},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.8,\"raster\":0.9,\"total\":3},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":2.2,\"raster\":1.2,\"total\":3.7},{\"build\":2.5,\"raster\":0.9,\"total\":3.7},{\"build\":2,\"raster\":1,\"total\":3.3},{\"build\":1.8,\"raster\":0.9,\"total\":3.2},{\"build\":2.2,\"raster\":1,\"total\":3.5},{\"build\":2.2,\"raster\":0.9,\"total\":3.4},{\"build\":1.8,\"raster\":1,\"total\":3.2},{\"build\":1.9,\"raster\":0.9,\"total\":3.3},{\"build\":1.7,\"raster\":0.8,\"total\":2.9},{\"build\":1.5,\"raster\":1.1,\"total\":3.1},{\"build\":2,\"raster\":1.2,\"total\":3.5},{\"build\":2,\"raster\":1,\"total\":3.4},{\"build\":2.4,\"raster\":1.1,\"total\":3.9},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":1.4,\"raster\":0.9,\"total\":2.7}],\"label\":\"after\",\"phase\":\"scroll1\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":9,\"avg_build_ms\":3.76,\"avg_raster_ms\":0.98,\"avg_total_ms\":5.3,\"p90_build_ms\":16.9,\"p90_raster_ms\":2.1,\"max_build_ms\":16.9,\"max_raster_ms\":2.1,\"jank_frames\":1,\"yellow_frames\":1,\"red_frames\":0,\"samples\":[{\"build\":1.7,\"raster\":0.6,\"total\":2.7},{\"build\":2.1,\"raster\":1.1,\"total\":3.6},{\"build\":1.9,\"raster\":0.7,\"total\":3},{\"build\":1.5,\"raster\":1.3,\"total\":3.1},{\"build\":1.4,\"raster\":1,\"total\":2.8},{\"build\":16.9,\"raster\":2.1,\"total\":21.1},{\"build\":3,\"raster\":0.7,\"total\":4.3},{\"build\":3,\"raster\":0.6,\"total\":3.8},{\"build\":2.3,\"raster\":0.7,\"total\":3.3}],\"label\":\"after\",\"phase\":\"detail\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":62,\"avg_build_ms\":1.68,\"avg_raster_ms\":1.08,\"avg_total_ms\":3.19,\"p90_build_ms\":2,\"p90_raster_ms\":1.3,\"max_build_ms\":4,\"max_raster_ms\":2.4,\"jank_frames\":0,\"yellow_frames\":0,\"red_frames\":0,\"samples\":[{\"build\":4,\"raster\":2.4,\"total\":8.3},{\"build\":2,\"raster\":1,\"total\":3.5},{\"build\":2.4,\"raster\":1,\"total\":3.9},{\"build\":1.7,\"raster\":0.9,\"total\":3.3},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.8,\"raster\":1.3,\"total\":3.5},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":1.6,\"raster\":1.2,\"total\":3.2},{\"build\":1.4,\"raster\":0.8,\"total\":2.4},{\"build\":1.4,\"raster\":0.8,\"total\":2.5},{\"build\":1.4,\"raster\":0.7,\"total\":2.3},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.4,\"raster\":0.6,\"total\":2.3},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.4,\"raster\":0.9,\"total\":2.6},{\"build\":1.9,\"raster\":1.1,\"total\":3.3},{\"build\":1.7,\"raster\":1.1,\"total\":3.4},{\"build\":2,\"raster\":1.8,\"total\":4.6},{\"build\":1.5,\"raster\":1.1,\"total\":3.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.1,\"raster\":1.1,\"total\":2.8},{\"build\":1.1,\"raster\":1.1,\"total\":2.5},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.5,\"raster\":0.8,\"total\":2.6},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.5,\"raster\":1.1,\"total\":2.9},{\"build\":1.5,\"raster\":0.8,\"total\":2.7},{\"build\":1.6,\"raster\":0.9,\"total\":2.8},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":1.6,\"raster\":1.1,\"total\":3.2},{\"build\":2,\"raster\":1.4,\"total\":4},{\"build\":1.9,\"raster\":1.6,\"total\":4},{\"build\":1.8,\"raster\":1.2,\"total\":3.5},{\"build\":1.7,\"raster\":0.9,\"total\":2.9},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":0.8,\"total\":2.9},{\"build\":2.8,\"raster\":0.9,\"total\":4.1},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.7,\"raster\":0.9,\"total\":2.9},{\"build\":1.6,\"raster\":1.3,\"total\":3.4},{\"build\":1.7,\"raster\":1,\"total\":3},{\"build\":1.3,\"raster\":1.3,\"total\":2.9},{\"build\":2.1,\"raster\":1.3,\"total\":4},{\"build\":1.4,\"raster\":1.1,\"total\":2.9},{\"build\":1.6,\"raster\":1,\"total\":2.9},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.5,\"raster\":0.9,\"total\":2.7},{\"build\":1.8,\"raster\":1,\"total\":3.3},{\"build\":1.6,\"raster\":0.9,\"total\":2.9},{\"build\":1.7,\"raster\":1.1,\"total\":3.2},{\"build\":1.1,\"raster\":1.2,\"total\":2.6},{\"build\":1.6,\"raster\":1.2,\"total\":3.2},{\"build\":1.7,\"raster\":1.2,\"total\":3.5},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":1.5,\"raster\":0.9,\"total\":2.8},{\"build\":1.6,\"raster\":1.1,\"total\":3.1},{\"build\":1.8,\"raster\":2.2,\"total\":4.5},{\"build\":2.5,\"raster\":1.4,\"total\":4.3}],\"label\":\"after\",\"phase\":\"back\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":26,\"avg_build_ms\":2.08,\"avg_raster_ms\":1.12,\"avg_total_ms\":3.65,\"p90_build_ms\":2.2,\"p90_raster_ms\":1.6,\"max_build_ms\":10.1,\"max_raster_ms\":1.8,\"jank_frames\":0,\"yellow_frames\":0,\"red_frames\":0,\"samples\":[{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.7,\"raster\":0.8,\"total\":2.7},{\"build\":1.9,\"raster\":0.8,\"total\":3},{\"build\":1.8,\"raster\":1.2,\"total\":3.4},{\"build\":1.6,\"raster\":0.8,\"total\":2.8},{\"build\":1.6,\"raster\":1.3,\"total\":3.2},{\"build\":1.8,\"raster\":0.7,\"total\":3},{\"build\":10.1,\"raster\":0.8,\"total\":11.5},{\"build\":2.2,\"raster\":1.4,\"total\":4.2},{\"build\":1.8,\"raster\":0.9,\"total\":3.2},{\"build\":1.9,\"raster\":1.3,\"total\":3.6},{\"build\":1.8,\"raster\":1.1,\"total\":3.4},{\"build\":1.7,\"raster\":0.9,\"total\":3},{\"build\":1.6,\"raster\":1.7,\"total\":4},{\"build\":1.9,\"raster\":1.8,\"total\":4.3},{\"build\":1.2,\"raster\":1,\"total\":2.6},{\"build\":2.2,\"raster\":1.1,\"total\":3.7},{\"build\":2,\"raster\":0.9,\"total\":3.3},{\"build\":1.1,\"raster\":1.6,\"total\":3.1},{\"build\":1.8,\"raster\":1.2,\"total\":3.3},{\"build\":1.7,\"raster\":1.1,\"total\":3.4},{\"build\":2.1,\"raster\":1.3,\"total\":3.9},{\"build\":1.4,\"raster\":1.4,\"total\":3.2},{\"build\":1.7,\"raster\":0.9,\"total\":3.2},{\"build\":1.9,\"raster\":1,\"total\":3.4}],\"label\":\"after\",\"phase\":\"refresh\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":73,\"avg_build_ms\":4.33,\"avg_raster_ms\":1.26,\"avg_total_ms\":6.4,\"p90_build_ms\":7.9,\"p90_raster_ms\":1.7,\"max_build_ms\":15,\"max_raster_ms\":2.8,\"jank_frames\":0,\"yellow_frames\":0,\"red_frames\":0,\"samples\":[{\"build\":1.7,\"raster\":1.7,\"total\":4.2},{\"build\":1.3,\"raster\":0.9,\"total\":2.6},{\"build\":2.1,\"raster\":1.8,\"total\":4.4},{\"build\":2.4,\"raster\":1.3,\"total\":4.1},{\"build\":1.7,\"raster\":1.2,\"total\":3.3},{\"build\":1.4,\"raster\":1.4,\"total\":3.2},{\"build\":1.1,\"raster\":0.9,\"total\":2.6},{\"build\":7.4,\"raster\":1.1,\"total\":9.1},{\"build\":5.8,\"raster\":1.3,\"total\":8},{\"build\":7.9,\"raster\":1.6,\"total\":10.3},{\"build\":7.1,\"raster\":1.4,\"total\":9.5},{\"build\":5.4,\"raster\":1.7,\"total\":9},{\"build\":6.3,\"raster\":1,\"total\":8.2},{\"build\":8.5,\"raster\":1.2,\"total\":10.5},{\"build\":6.7,\"raster\":1.6,\"total\":9.4},{\"build\":2.6,\"raster\":1.1,\"total\":4},{\"build\":3.7,\"raster\":0.8,\"total\":4.8},{\"build\":1.8,\"raster\":1,\"total\":3.7},{\"build\":1.8,\"raster\":0.9,\"total\":3.1},{\"build\":5.7,\"raster\":1.3,\"total\":8},{\"build\":6.9,\"raster\":1.7,\"total\":9.4},{\"build\":6.1,\"raster\":1.5,\"total\":8.9},{\"build\":10.9,\"raster\":1.2,\"total\":12.9},{\"build\":6.2,\"raster\":1.8,\"total\":9.3},{\"build\":5.7,\"raster\":1.2,\"total\":7.8},{\"build\":6.2,\"raster\":1.2,\"total\":7.9},{\"build\":6.1,\"raster\":1.2,\"total\":8.2},{\"build\":2.4,\"raster\":0.9,\"total\":3.9},{\"build\":1.5,\"raster\":1.2,\"total\":3.3},{\"build\":2.4,\"raster\":1.3,\"total\":4.4},{\"build\":2.1,\"raster\":0.9,\"total\":3.4},{\"build\":9.7,\"raster\":1.1,\"total\":11.3},{\"build\":5.5,\"raster\":2.1,\"total\":17.3},{\"build\":7.4,\"raster\":1.4,\"total\":9.6},{\"build\":7.6,\"raster\":1.5,\"total\":10.2},{\"build\":15,\"raster\":1.6,\"total\":18.2},{\"build\":5.1,\"raster\":1.4,\"total\":7.5},{\"build\":5.9,\"raster\":1.2,\"total\":8.1},{\"build\":5.5,\"raster\":1.1,\"total\":7},{\"build\":2.8,\"raster\":1.3,\"total\":4.9},{\"build\":2,\"raster\":0.9,\"total\":3.2},{\"build\":1.7,\"raster\":1.2,\"total\":3.4},{\"build\":3.1,\"raster\":1.5,\"total\":5},{\"build\":8.3,\"raster\":0.9,\"total\":10.2},{\"build\":7.9,\"raster\":2.6,\"total\":11.3},{\"build\":14.2,\"raster\":2.8,\"total\":17.9},{\"build\":7.7,\"raster\":1.1,\"total\":9.6},{\"build\":11.4,\"raster\":1,\"total\":13},{\"build\":5.7,\"raster\":1.2,\"total\":7.9},{\"build\":4.5,\"raster\":0.9,\"total\":5.9},{\"build\":6,\"raster\":1.2,\"total\":7.5},{\"build\":3.1,\"raster\":1.2,\"total\":5.1},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.5,\"raster\":1,\"total\":3.3},{\"build\":1.9,\"raster\":0.9,\"total\":3.2},{\"build\":1.2,\"raster\":1.2,\"total\":3.3},{\"build\":1.7,\"raster\":1,\"total\":3.2},{\"build\":1.6,\"raster\":0.9,\"total\":3},{\"build\":2.1,\"raster\":1.1,\"total\":3.5},{\"build\":1.4,\"raster\":1.1,\"total\":2.8},{\"build\":1.9,\"raster\":1.8,\"total\":4.6},{\"build\":1.1,\"raster\":1.1,\"total\":2.6},{\"build\":1.6,\"raster\":1.1,\"total\":4.1},{\"build\":1.9,\"raster\":1,\"total\":3.3},{\"build\":1.9,\"raster\":1.2,\"total\":3.5},{\"build\":1.8,\"raster\":1.5,\"total\":4},{\"build\":1.9,\"raster\":1,\"total\":3.4},{\"build\":2.2,\"raster\":1.3,\"total\":3.9},{\"build\":2.2,\"raster\":1,\"total\":3.6},{\"build\":1.8,\"raster\":1,\"total\":3.1},{\"build\":1.4,\"raster\":1.3,\"total\":3.1},{\"build\":1.2,\"raster\":1.1,\"total\":2.7},{\"build\":3,\"raster\":1.2,\"total\":4.5}],\"label\":\"after\",\"phase\":\"scroll2\"}",
+    "[console:log] PERF_MEMORY_BEFORE_NAV",
+    "[console:log] PERF_MEMORY_AFTER_NAV requests=2",
+    "[console:log] PERF_SCENARIO_DONE",
+    "[screenshot] after-after-scenario.png"
+  ]
+}

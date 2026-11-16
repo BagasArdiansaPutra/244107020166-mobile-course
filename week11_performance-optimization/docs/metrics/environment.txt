@@ -1,0 +1,36 @@
+$ flutter --version
+Flutter 3.47.2 ΓÇó channel stable ΓÇó https://github.com/flutter/flutter.git
+Framework ΓÇó revision d3b14c8769 (3 months ago) ΓÇó 2026-08-26 16:07:51 -0700
+Engine ΓÇó hash 1cf1c4773fb941c4c74a7f8bb144a8837596c0f4 (revision a804b26164) (2 months ago) ΓÇó 2026-08-26 18:46:13.000Z
+Tools ΓÇó Dart 3.13.2 ΓÇó DevTools 2.60.0
+
+$ flutter devices
+Found 3 connected devices:
+  Windows (desktop) ΓÇó windows ΓÇó windows-x64    ΓÇó Microsoft Windows [Version 10.0.26300.9974]
+  Chrome (web)      ΓÇó chrome  ΓÇó web-javascript ΓÇó Google Chrome 157.0.8103.51
+  Edge (web)        ΓÇó edge    ΓÇó web-javascript ΓÇó Microsoft Edge 157.0.4341.60
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+
+$ flutter emulators
+No emulators available.
+
+To create a new emulator, run 'flutter emulators --create [--name xyz]'.
+
+You can find more information on managing emulators at the links below:
+  https://developer.android.com/studio/run/managing-avds
+  https://developer.android.com/studio/command-line/avdmanager
+
+$ flutter doctor -v (ringkas)
+[ΓêÜ] Flutter (Channel stable, 3.47.2, on Microsoft Windows [Version 10.0.26300.9974], locale en-ID) [1,196ms]
+    ΓÇó Flutter version 3.47.2 on channel stable at D:\flutter
+[ΓêÜ] Windows Version (Windows 11 or higher, 26H2, 2009) [3.6s]
+[!] Android toolchain - develop for Android devices (Android SDK version 36.0.0) [6.9s]
+[ΓêÜ] Chrome - develop for the web [56ms]
+    ΓÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+[X] Visual Studio - develop Windows apps [51ms]
+    X Visual Studio not installed; this is necessary to develop Windows apps.
+[ΓêÜ] Connected device (3 available) [960ms]
+[ΓêÜ] Network resources [1,014ms]

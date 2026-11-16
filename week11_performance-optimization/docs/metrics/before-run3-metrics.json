@@ -1,0 +1,850 @@
+{
+  "label": "before",
+  "screenshots": [
+    "before-app.png",
+    "before-scrolled.png",
+    "before-detail.png",
+    "before-after-scenario.png"
+  ],
+  "metrics": {
+    "beforeScroll": {
+      "Timestamp": 280155.113006,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 4,
+      "Frames": 2,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 80,
+      "Resources": 64,
+      "ContextLifecycleStateObservers": 10,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 4,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 2,
+      "ArrayBufferContents": 3170,
+      "LayoutCount": 5,
+      "RecalcStyleCount": 8,
+      "LayoutDuration": 0.054877,
+      "RecalcStyleDuration": 0.004584,
+      "DevToolsCommandDuration": 0.000043,
+      "ScriptDuration": 8.484663,
+      "V8CompileDuration": 0.000107,
+      "TaskDuration": 8.77152,
+      "TaskOtherDuration": 0.227246,
+      "ThreadTime": 7.751774,
+      "ProcessTime": 13.654322,
+      "JSHeapUsedSize": 117358784,
+      "JSHeapTotalSize": 171491328,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 280144.394494,
+      "NavigationStart": 280144.345515
+    },
+    "detail": {
+      "Timestamp": 280184.624173,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 4,
+      "Frames": 2,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 80,
+      "Resources": 110,
+      "ContextLifecycleStateObservers": 10,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 4,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 2,
+      "ArrayBufferContents": 3241,
+      "LayoutCount": 5,
+      "RecalcStyleCount": 8,
+      "LayoutDuration": 0.054877,
+      "RecalcStyleDuration": 0.004584,
+      "DevToolsCommandDuration": 0.022013,
+      "ScriptDuration": 36.714417,
+      "V8CompileDuration": 0.000107,
+      "TaskDuration": 37.29187,
+      "TaskOtherDuration": 0.495872,
+      "ThreadTime": 32.834231,
+      "ProcessTime": 45.600877,
+      "JSHeapUsedSize": 316962660,
+      "JSHeapTotalSize": 361484288,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 280144.394494,
+      "NavigationStart": 280144.345515
+    },
+    "memoryBeforeNav": {
+      "Timestamp": 280204.501744,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 12,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 3056,
+      "LayoutCount": 5,
+      "RecalcStyleCount": 8,
+      "LayoutDuration": 0.054877,
+      "RecalcStyleDuration": 0.004584,
+      "DevToolsCommandDuration": 0.022552,
+      "ScriptDuration": 54.571327,
+      "V8CompileDuration": 0.000107,
+      "TaskDuration": 56.449385,
+      "TaskOtherDuration": 1.795938,
+      "ThreadTime": 49.669782,
+      "ProcessTime": 68.76672,
+      "JSHeapUsedSize": 115102756,
+      "JSHeapTotalSize": 154021888,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 280144.394494,
+      "NavigationStart": 280144.345515
+    },
+    "memoryAfterNav": {
+      "Timestamp": 280254.05004,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 27,
+      "LayoutObjects": 17,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 68,
+      "Resources": 3,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 3082,
+      "LayoutCount": 5,
+      "RecalcStyleCount": 8,
+      "LayoutDuration": 0.054877,
+      "RecalcStyleDuration": 0.004584,
+      "DevToolsCommandDuration": 0.023072,
+      "ScriptDuration": 99.873962,
+      "V8CompileDuration": 0.000107,
+      "TaskDuration": 105.347681,
+      "TaskOtherDuration": 5.391079,
+      "ThreadTime": 93.016204,
+      "ProcessTime": 129.36204,
+      "JSHeapUsedSize": 361922452,
+      "JSHeapTotalSize": 480067584,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 280144.394494,
+      "NavigationStart": 280144.345515
+    }
+  },
+  "coldStart": {
+    "frame_count": 22,
+    "avg_build_ms": 725.47,
+    "avg_raster_ms": 28.43,
+    "avg_total_ms": 890.23,
+    "p90_build_ms": 1184.8,
+    "p90_raster_ms": 12.7,
+    "max_build_ms": 5394.4,
+    "max_raster_ms": 328,
+    "jank_frames": 13,
+    "yellow_frames": 1,
+    "red_frames": 12,
+    "samples": [
+      {
+        "build": 22.8,
+        "raster": 328,
+        "total": 419.5
+      },
+      {
+        "build": 5394.4,
+        "raster": 12.7,
+        "total": 5419.6
+      },
+      {
+        "build": 6.7,
+        "raster": 2.5,
+        "total": 10.1
+      },
+      {
+        "build": 876.4,
+        "raster": 3.4,
+        "total": 881
+      },
+      {
+        "build": 713.1,
+        "raster": 3.2,
+        "total": 718
+      },
+      {
+        "build": 11.2,
+        "raster": 6.7,
+        "total": 21.8
+      },
+      {
+        "build": 831,
+        "raster": 3.9,
+        "total": 836.1
+      },
+      {
+        "build": 5.3,
+        "raster": 2.2,
+        "total": 8.8
+      },
+      {
+        "build": 1184.8,
+        "raster": 2.4,
+        "total": 1192.6
+      },
+      {
+        "build": 1181.3,
+        "raster": 212.4,
+        "total": 1400.7
+      },
+      {
+        "build": 396.1,
+        "raster": 3.1,
+        "total": 441.6
+      },
+      {
+        "build": 237.2,
+        "raster": 11,
+        "total": 3079.7
+      },
+      {
+        "build": 26.6,
+        "raster": 10,
+        "total": 38
+      },
+      {
+        "build": 1.3,
+        "raster": 1.1,
+        "total": 2.6
+      },
+      {
+        "build": 42.6,
+        "raster": 3.5,
+        "total": 49.5
+      },
+      {
+        "build": 7.8,
+        "raster": 2.2,
+        "total": 13.9
+      },
+      {
+        "build": 4.4,
+        "raster": 2.4,
+        "total": 7.9
+      },
+      {
+        "build": 4.1,
+        "raster": 1.7,
+        "total": 6.5
+      },
+      {
+        "build": 4,
+        "raster": 1.9,
+        "total": 7
+      },
+      {
+        "build": 4261.5,
+        "raster": 4.3,
+        "total": 4274
+      },
+      {
+        "build": 3.3,
+        "raster": 4.5,
+        "total": 8.7
+      },
+      {
+        "build": 744.4,
+        "raster": 2.3,
+        "total": 747.5
+      }
+    ],
+    "label": "before",
+    "phase": "cold_start",
+    "requests": 3
+  },
+  "profile": {
+    "frame_count": 43,
+    "avg_build_ms": 521.34,
+    "avg_raster_ms": 53.18,
+    "avg_total_ms": 643.06,
+    "p90_build_ms": 977.3,
+    "p90_raster_ms": 200.4,
+    "max_build_ms": 4477.4,
+    "max_raster_ms": 241,
+    "jank_frames": 35,
+    "yellow_frames": 1,
+    "red_frames": 34,
+    "samples": [
+      {
+        "build": 727.6,
+        "raster": 2.4,
+        "total": 730.7
+      },
+      {
+        "build": 285.1,
+        "raster": 26.4,
+        "total": 314.9
+      },
+      {
+        "build": 929,
+        "raster": 77,
+        "total": 1009.9
+      },
+      {
+        "build": 2.7,
+        "raster": 138.5,
+        "total": 143
+      },
+      {
+        "build": 861.6,
+        "raster": 6.4,
+        "total": 868.8
+      },
+      {
+        "build": 4.5,
+        "raster": 241,
+        "total": 247.1
+      },
+      {
+        "build": 719.4,
+        "raster": 6.6,
+        "total": 727.2
+      },
+      {
+        "build": 2.3,
+        "raster": 238,
+        "total": 242.3
+      },
+      {
+        "build": 725,
+        "raster": 7,
+        "total": 732.9
+      },
+      {
+        "build": 4.6,
+        "raster": 235.2,
+        "total": 241
+      },
+      {
+        "build": 977.3,
+        "raster": 5.9,
+        "total": 984.1
+      },
+      {
+        "build": 3.2,
+        "raster": 200.4,
+        "total": 205.4
+      },
+      {
+        "build": 851.5,
+        "raster": 8.7,
+        "total": 861
+      },
+      {
+        "build": 3.9,
+        "raster": 162.2,
+        "total": 167.6
+      },
+      {
+        "build": 892.1,
+        "raster": 4.6,
+        "total": 897.3
+      },
+      {
+        "build": 3.8,
+        "raster": 183.6,
+        "total": 189.4
+      },
+      {
+        "build": 805.4,
+        "raster": 3.7,
+        "total": 809.7
+      },
+      {
+        "build": 722.1,
+        "raster": 3.8,
+        "total": 726.7
+      },
+      {
+        "build": 1.9,
+        "raster": 1.4,
+        "total": 4.1
+      },
+      {
+        "build": 1265.9,
+        "raster": 3.5,
+        "total": 1303.4
+      },
+      {
+        "build": 231.4,
+        "raster": 2.1,
+        "total": 3078.6
+      },
+      {
+        "build": 16.9,
+        "raster": 2.3,
+        "total": 20.4
+      },
+      {
+        "build": 2.4,
+        "raster": 0.9,
+        "total": 3.9
+      },
+      {
+        "build": 3.6,
+        "raster": 11.3,
+        "total": 17.3
+      },
+      {
+        "build": 34.6,
+        "raster": 3,
+        "total": 39.7
+      },
+      {
+        "build": 5.1,
+        "raster": 2.5,
+        "total": 11.2
+      },
+      {
+        "build": 3.3,
+        "raster": 1.2,
+        "total": 5.3
+      },
+      {
+        "build": 2.8,
+        "raster": 1.5,
+        "total": 5.1
+      },
+      {
+        "build": 3.8,
+        "raster": 1.8,
+        "total": 6.6
+      },
+      {
+        "build": 4477.4,
+        "raster": 4.7,
+        "total": 4490.3
+      },
+      {
+        "build": 2.6,
+        "raster": 2.4,
+        "total": 5.7
+      },
+      {
+        "build": 746,
+        "raster": 2.7,
+        "total": 749.6
+      },
+      {
+        "build": 900.4,
+        "raster": 2.5,
+        "total": 903.7
+      },
+      {
+        "build": 1805.9,
+        "raster": 68.1,
+        "total": 1879.8
+      },
+      {
+        "build": 996,
+        "raster": 4.2,
+        "total": 1003.4
+      },
+      {
+        "build": 5.7,
+        "raster": 107.6,
+        "total": 114.7
+      },
+      {
+        "build": 775.9,
+        "raster": 6,
+        "total": 782.7
+      },
+      {
+        "build": 3.6,
+        "raster": 133.4,
+        "total": 138.3
+      },
+      {
+        "build": 879.9,
+        "raster": 4.1,
+        "total": 884.9
+      },
+      {
+        "build": 3.8,
+        "raster": 130.2,
+        "total": 135.7
+      },
+      {
+        "build": 913.6,
+        "raster": 4.3,
+        "total": 918.8
+      },
+      {
+        "build": 3,
+        "raster": 230.3,
+        "total": 234.3
+      },
+      {
+        "build": 811.1,
+        "raster": 3.2,
+        "total": 814.9
+      }
+    ],
+    "label": "before",
+    "phase": "steady_state",
+    "requests": 3,
+    "total_requests": 6
+  },
+  "phases": {
+    "scroll1": {
+      "frame_count": 18,
+      "avg_build_ms": 473.39,
+      "avg_raster_ms": 86.19,
+      "avg_total_ms": 561.06,
+      "p90_build_ms": 929,
+      "p90_raster_ms": 238,
+      "max_build_ms": 977.3,
+      "max_raster_ms": 241,
+      "jank_frames": 18,
+      "yellow_frames": 0,
+      "red_frames": 18,
+      "samples": [
+        {
+          "build": 727.6,
+          "raster": 2.4,
+          "total": 730.7
+        },
+        {
+          "build": 285.1,
+          "raster": 26.4,
+          "total": 314.9
+        },
+        {
+          "build": 929,
+          "raster": 77,
+          "total": 1009.9
+        },
+        {
+          "build": 2.7,
+          "raster": 138.5,
+          "total": 143
+        },
+        {
+          "build": 861.6,
+          "raster": 6.4,
+          "total": 868.8
+        },
+        {
+          "build": 4.5,
+          "raster": 241,
+          "total": 247.1
+        },
+        {
+          "build": 719.4,
+          "raster": 6.6,
+          "total": 727.2
+        },
+        {
+          "build": 2.3,
+          "raster": 238,
+          "total": 242.3
+        },
+        {
+          "build": 725,
+          "raster": 7,
+          "total": 732.9
+        },
+        {
+          "build": 4.6,
+          "raster": 235.2,
+          "total": 241
+        },
+        {
+          "build": 977.3,
+          "raster": 5.9,
+          "total": 984.1
+        },
+        {
+          "build": 3.2,
+          "raster": 200.4,
+          "total": 205.4
+        },
+        {
+          "build": 851.5,
+          "raster": 8.7,
+          "total": 861
+        },
+        {
+          "build": 3.9,
+          "raster": 162.2,
+          "total": 167.6
+        },
+        {
+          "build": 892.1,
+          "raster": 4.6,
+          "total": 897.3
+        },
+        {
+          "build": 3.8,
+          "raster": 183.6,
+          "total": 189.4
+        },
+        {
+          "build": 805.4,
+          "raster": 3.7,
+          "total": 809.7
+        },
+        {
+          "build": 722.1,
+          "raster": 3.8,
+          "total": 726.7
+        }
+      ],
+      "label": "before",
+      "phase": "scroll1"
+    },
+    "detail": {
+      "frame_count": 6,
+      "avg_build_ms": 253.68,
+      "avg_raster_ms": 3.58,
+      "avg_total_ms": 737.95,
+      "p90_build_ms": 1265.9,
+      "p90_raster_ms": 11.3,
+      "max_build_ms": 1265.9,
+      "max_raster_ms": 11.3,
+      "jank_frames": 3,
+      "yellow_frames": 1,
+      "red_frames": 2,
+      "samples": [
+        {
+          "build": 1.9,
+          "raster": 1.4,
+          "total": 4.1
+        },
+        {
+          "build": 1265.9,
+          "raster": 3.5,
+          "total": 1303.4
+        },
+        {
+          "build": 231.4,
+          "raster": 2.1,
+          "total": 3078.6
+        },
+        {
+          "build": 16.9,
+          "raster": 2.3,
+          "total": 20.4
+        },
+        {
+          "build": 2.4,
+          "raster": 0.9,
+          "total": 3.9
+        },
+        {
+          "build": 3.6,
+          "raster": 11.3,
+          "total": 17.3
+        }
+      ],
+      "label": "before",
+      "phase": "detail"
+    },
+    "back": {
+      "frame_count": 8,
+      "avg_build_ms": 659.45,
+      "avg_raster_ms": 2.48,
+      "avg_total_ms": 664.19,
+      "p90_build_ms": 4477.4,
+      "p90_raster_ms": 4.7,
+      "max_build_ms": 4477.4,
+      "max_raster_ms": 4.7,
+      "jank_frames": 3,
+      "yellow_frames": 0,
+      "red_frames": 3,
+      "samples": [
+        {
+          "build": 34.6,
+          "raster": 3,
+          "total": 39.7
+        },
+        {
+          "build": 5.1,
+          "raster": 2.5,
+          "total": 11.2
+        },
+        {
+          "build": 3.3,
+          "raster": 1.2,
+          "total": 5.3
+        },
+        {
+          "build": 2.8,
+          "raster": 1.5,
+          "total": 5.1
+        },
+        {
+          "build": 3.8,
+          "raster": 1.8,
+          "total": 6.6
+        },
+        {
+          "build": 4477.4,
+          "raster": 4.7,
+          "total": 4490.3
+        },
+        {
+          "build": 2.6,
+          "raster": 2.4,
+          "total": 5.7
+        },
+        {
+          "build": 746,
+          "raster": 2.7,
+          "total": 749.6
+        }
+      ],
+      "label": "before",
+      "phase": "back"
+    },
+    "refresh": {
+      "frame_count": 2,
+      "avg_build_ms": 1353.15,
+      "avg_raster_ms": 35.3,
+      "avg_total_ms": 1391.75,
+      "p90_build_ms": 1805.9,
+      "p90_raster_ms": 68.1,
+      "max_build_ms": 1805.9,
+      "max_raster_ms": 68.1,
+      "jank_frames": 2,
+      "yellow_frames": 0,
+      "red_frames": 2,
+      "samples": [
+        {
+          "build": 900.4,
+          "raster": 2.5,
+          "total": 903.7
+        },
+        {
+          "build": 1805.9,
+          "raster": 68.1,
+          "total": 1879.8
+        }
+      ],
+      "label": "before",
+      "phase": "refresh"
+    },
+    "scroll2": {
+      "frame_count": 9,
+      "avg_build_ms": 488.07,
+      "avg_raster_ms": 69.26,
+      "avg_total_ms": 558.63,
+      "p90_build_ms": 996,
+      "p90_raster_ms": 230.3,
+      "max_build_ms": 996,
+      "max_raster_ms": 230.3,
+      "jank_frames": 9,
+      "yellow_frames": 0,
+      "red_frames": 9,
+      "samples": [
+        {
+          "build": 996,
+          "raster": 4.2,
+          "total": 1003.4
+        },
+        {
+          "build": 5.7,
+          "raster": 107.6,
+          "total": 114.7
+        },
+        {
+          "build": 775.9,
+          "raster": 6,
+          "total": 782.7
+        },
+        {
+          "build": 3.6,
+          "raster": 133.4,
+          "total": 138.3
+        },
+        {
+          "build": 879.9,
+          "raster": 4.1,
+          "total": 884.9
+        },
+        {
+          "build": 3.8,
+          "raster": 130.2,
+          "total": 135.7
+        },
+        {
+          "build": 913.6,
+          "raster": 4.3,
+          "total": 918.8
+        },
+        {
+          "build": 3,
+          "raster": 230.3,
+          "total": 234.3
+        },
+        {
+          "build": 811.1,
+          "raster": 3.2,
+          "total": 814.9
+        }
+      ],
+      "label": "before",
+      "phase": "scroll2"
+    }
+  },
+  "console": [
+    "[open] http://127.0.0.1:8081/",
+    "[console:debug] Injecting <script> tag. Using callback.",
+    "[console:log] PERF_BOOT label=before",
+    "[console:log] PERF_READY_LIST requests=1",
+    "[screenshot] before-app.png",
+    "[console:log] PERF_COLD_START {\"frame_count\":22,\"avg_build_ms\":725.47,\"avg_raster_ms\":28.43,\"avg_total_ms\":890.23,\"p90_build_ms\":1184.8,\"p90_raster_ms\":12.7,\"max_build_ms\":5394.4,\"max_raster_ms\":328,\"jank_frames\":13,\"yellow_frames\":1,\"red_frames\":12,\"samples\":[{\"build\":22.8,\"raster\":328,\"total\":419.5},{\"build\":5394.4,\"raster\":12.7,\"total\":5419.6},{\"build\":6.7,\"raster\":2.5,\"total\":10.1},{\"build\":876.4,\"raster\":3.4,\"total\":881},{\"build\":713.1,\"raster\":3.2,\"total\":718},{\"build\":11.2,\"raster\":6.7,\"total\":21.8},{\"build\":831,\"raster\":3.9,\"total\":836.1},{\"build\":5.3,\"raster\":2.2,\"total\":8.8},{\"build\":1184.8,\"raster\":2.4,\"total\":1192.6},{\"build\":1181.3,\"raster\":212.4,\"total\":1400.7},{\"build\":396.1,\"raster\":3.1,\"total\":441.6},{\"build\":237.2,\"raster\":11,\"total\":3079.7},{\"build\":26.6,\"raster\":10,\"total\":38},{\"build\":1.3,\"raster\":1.1,\"total\":2.6},{\"build\":42.6,\"raster\":3.5,\"total\":49.5},{\"build\":7.8,\"raster\":2.2,\"total\":13.9},{\"build\":4.4,\"raster\":2.4,\"total\":7.9},{\"build\":4.1,\"raster\":1.7,\"total\":6.5},{\"build\":4,\"raster\":1.9,\"total\":7},{\"build\":4261.5,\"raster\":4.3,\"total\":4274},{\"build\":3.3,\"raster\":4.5,\"total\":8.7},{\"build\":744.4,\"raster\":2.3,\"total\":747.5}],\"label\":\"before\",\"phase\":\"cold_start\",\"requests\":3}",
+    "[console:log] PERF_WARMUP_DONE requests=3",
+    "[console:log] PERF_CHECKPOINT_SCROLLED",
+    "[console:log] PERF_CHECKPOINT_DETAIL",
+    "[screenshot] before-scrolled.png",
+    "[screenshot] before-detail.png",
+    "[console:log] PERF_RESULT {\"frame_count\":43,\"avg_build_ms\":521.34,\"avg_raster_ms\":53.18,\"avg_total_ms\":643.06,\"p90_build_ms\":977.3,\"p90_raster_ms\":200.4,\"max_build_ms\":4477.4,\"max_raster_ms\":241,\"jank_frames\":35,\"yellow_frames\":1,\"red_frames\":34,\"samples\":[{\"build\":727.6,\"raster\":2.4,\"total\":730.7},{\"build\":285.1,\"raster\":26.4,\"total\":314.9},{\"build\":929,\"raster\":77,\"total\":1009.9},{\"build\":2.7,\"raster\":138.5,\"total\":143},{\"build\":861.6,\"raster\":6.4,\"total\":868.8},{\"build\":4.5,\"raster\":241,\"total\":247.1},{\"build\":719.4,\"raster\":6.6,\"total\":727.2},{\"build\":2.3,\"raster\":238,\"total\":242.3},{\"build\":725,\"raster\":7,\"total\":732.9},{\"build\":4.6,\"raster\":235.2,\"total\":241},{\"build\":977.3,\"raster\":5.9,\"total\":984.1},{\"build\":3.2,\"raster\":200.4,\"total\":205.4},{\"build\":851.5,\"raster\":8.7,\"total\":861},{\"build\":3.9,\"raster\":162.2,\"total\":167.6},{\"build\":892.1,\"raster\":4.6,\"total\":897.3},{\"build\":3.8,\"raster\":183.6,\"total\":189.4},{\"build\":805.4,\"raster\":3.7,\"total\":809.7},{\"build\":722.1,\"raster\":3.8,\"total\":726.7},{\"build\":1.9,\"raster\":1.4,\"total\":4.1},{\"build\":1265.9,\"raster\":3.5,\"total\":1303.4},{\"build\":231.4,\"raster\":2.1,\"total\":3078.6},{\"build\":16.9,\"raster\":2.3,\"total\":20.4},{\"build\":2.4,\"raster\":0.9,\"total\":3.9},{\"build\":3.6,\"raster\":11.3,\"total\":17.3},{\"build\":34.6,\"raster\":3,\"total\":39.7},{\"build\":5.1,\"raster\":2.5,\"total\":11.2},{\"build\":3.3,\"raster\":1.2,\"total\":5.3},{\"build\":2.8,\"raster\":1.5,\"total\":5.1},{\"build\":3.8,\"raster\":1.8,\"total\":6.6},{\"build\":4477.4,\"raster\":4.7,\"total\":4490.3},{\"build\":2.6,\"raster\":2.4,\"total\":5.7},{\"build\":746,\"raster\":2.7,\"total\":749.6},{\"build\":900.4,\"raster\":2.5,\"total\":903.7},{\"build\":1805.9,\"raster\":68.1,\"total\":1879.8},{\"build\":996,\"raster\":4.2,\"total\":1003.4},{\"build\":5.7,\"raster\":107.6,\"total\":114.7},{\"build\":775.9,\"raster\":6,\"total\":782.7},{\"build\":3.6,\"raster\":133.4,\"total\":138.3},{\"build\":879.9,\"raster\":4.1,\"total\":884.9},{\"build\":3.8,\"raster\":130.2,\"total\":135.7},{\"build\":913.6,\"raster\":4.3,\"total\":918.8},{\"build\":3,\"raster\":230.3,\"total\":234.3},{\"build\":811.1,\"raster\":3.2,\"total\":814.9}],\"label\":\"before\",\"phase\":\"steady_state\",\"requests\":3,\"total_requests\":6}",
+    "[console:log] PERF_PHASE {\"frame_count\":18,\"avg_build_ms\":473.39,\"avg_raster_ms\":86.19,\"avg_total_ms\":561.06,\"p90_build_ms\":929,\"p90_raster_ms\":238,\"max_build_ms\":977.3,\"max_raster_ms\":241,\"jank_frames\":18,\"yellow_frames\":0,\"red_frames\":18,\"samples\":[{\"build\":727.6,\"raster\":2.4,\"total\":730.7},{\"build\":285.1,\"raster\":26.4,\"total\":314.9},{\"build\":929,\"raster\":77,\"total\":1009.9},{\"build\":2.7,\"raster\":138.5,\"total\":143},{\"build\":861.6,\"raster\":6.4,\"total\":868.8},{\"build\":4.5,\"raster\":241,\"total\":247.1},{\"build\":719.4,\"raster\":6.6,\"total\":727.2},{\"build\":2.3,\"raster\":238,\"total\":242.3},{\"build\":725,\"raster\":7,\"total\":732.9},{\"build\":4.6,\"raster\":235.2,\"total\":241},{\"build\":977.3,\"raster\":5.9,\"total\":984.1},{\"build\":3.2,\"raster\":200.4,\"total\":205.4},{\"build\":851.5,\"raster\":8.7,\"total\":861},{\"build\":3.9,\"raster\":162.2,\"total\":167.6},{\"build\":892.1,\"raster\":4.6,\"total\":897.3},{\"build\":3.8,\"raster\":183.6,\"total\":189.4},{\"build\":805.4,\"raster\":3.7,\"total\":809.7},{\"build\":722.1,\"raster\":3.8,\"total\":726.7}],\"label\":\"before\",\"phase\":\"scroll1\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":6,\"avg_build_ms\":253.68,\"avg_raster_ms\":3.58,\"avg_total_ms\":737.95,\"p90_build_ms\":1265.9,\"p90_raster_ms\":11.3,\"max_build_ms\":1265.9,\"max_raster_ms\":11.3,\"jank_frames\":3,\"yellow_frames\":1,\"red_frames\":2,\"samples\":[{\"build\":1.9,\"raster\":1.4,\"total\":4.1},{\"build\":1265.9,\"raster\":3.5,\"total\":1303.4},{\"build\":231.4,\"raster\":2.1,\"total\":3078.6},{\"build\":16.9,\"raster\":2.3,\"total\":20.4},{\"build\":2.4,\"raster\":0.9,\"total\":3.9},{\"build\":3.6,\"raster\":11.3,\"total\":17.3}],\"label\":\"before\",\"phase\":\"detail\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":8,\"avg_build_ms\":659.45,\"avg_raster_ms\":2.48,\"avg_total_ms\":664.19,\"p90_build_ms\":4477.4,\"p90_raster_ms\":4.7,\"max_build_ms\":4477.4,\"max_raster_ms\":4.7,\"jank_frames\":3,\"yellow_frames\":0,\"red_frames\":3,\"samples\":[{\"build\":34.6,\"raster\":3,\"total\":39.7},{\"build\":5.1,\"raster\":2.5,\"total\":11.2},{\"build\":3.3,\"raster\":1.2,\"total\":5.3},{\"build\":2.8,\"raster\":1.5,\"total\":5.1},{\"build\":3.8,\"raster\":1.8,\"total\":6.6},{\"build\":4477.4,\"raster\":4.7,\"total\":4490.3},{\"build\":2.6,\"raster\":2.4,\"total\":5.7},{\"build\":746,\"raster\":2.7,\"total\":749.6}],\"label\":\"before\",\"phase\":\"back\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":2,\"avg_build_ms\":1353.15,\"avg_raster_ms\":35.3,\"avg_total_ms\":1391.75,\"p90_build_ms\":1805.9,\"p90_raster_ms\":68.1,\"max_build_ms\":1805.9,\"max_raster_ms\":68.1,\"jank_frames\":2,\"yellow_frames\":0,\"red_frames\":2,\"samples\":[{\"build\":900.4,\"raster\":2.5,\"total\":903.7},{\"build\":1805.9,\"raster\":68.1,\"total\":1879.8}],\"label\":\"before\",\"phase\":\"refresh\"}",
+    "[console:log] PERF_PHASE {\"frame_count\":9,\"avg_build_ms\":488.07,\"avg_raster_ms\":69.26,\"avg_total_ms\":558.63,\"p90_build_ms\":996,\"p90_raster_ms\":230.3,\"max_build_ms\":996,\"max_raster_ms\":230.3,\"jank_frames\":9,\"yellow_frames\":0,\"red_frames\":9,\"samples\":[{\"build\":996,\"raster\":4.2,\"total\":1003.4},{\"build\":5.7,\"raster\":107.6,\"total\":114.7},{\"build\":775.9,\"raster\":6,\"total\":782.7},{\"build\":3.6,\"raster\":133.4,\"total\":138.3},{\"build\":879.9,\"raster\":4.1,\"total\":884.9},{\"build\":3.8,\"raster\":130.2,\"total\":135.7},{\"build\":913.6,\"raster\":4.3,\"total\":918.8},{\"build\":3,\"raster\":230.3,\"total\":234.3},{\"build\":811.1,\"raster\":3.2,\"total\":814.9}],\"label\":\"before\",\"phase\":\"scroll2\"}",
+    "[console:log] PERF_MEMORY_BEFORE_NAV",
+    "[console:log] PERF_MEMORY_AFTER_NAV requests=16",
+    "[console:log] PERF_SCENARIO_DONE",
+    "[screenshot] before-after-scenario.png"
+  ]
+}

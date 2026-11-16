@@ -1,0 +1,31 @@
+name: week10_ai_feature_integration
+description: >
+  Week 10 — AI Feature Integration.
+  Aplikasi Flutter yang mengintegrasikan fitur AI (chat, OCR via vision,
+  speech-to-text) menggunakan Google Gemini API.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.0.0
+  go_router: ^18.0.0
+  google_generative_ai: ^0.4.0
+  image_picker: ^1.1.0
+  speech_to_text: ^7.0.0
+  shared_preferences: ^2.3.0
+  flutter_secure_storage: ^11.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
