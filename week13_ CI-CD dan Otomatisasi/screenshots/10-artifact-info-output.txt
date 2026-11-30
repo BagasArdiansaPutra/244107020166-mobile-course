@@ -1,0 +1,13 @@
+== Artefak build lokal ==
+D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\flutter-apk\app-release.apk
+  bytes : 47937724
+  MB    : 45.72
+  waktu : 11/30/2026 1:24:50 PM
+D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\bundle\release\app-release.aab
+  bytes : 47438024
+  MB    : 45.24
+  waktu : 11/30/2026 1:17:51 PM
+
+== SHA256 ==
+91584B8EF305C3B9AA49C20875E21EC879495E41120EBC512D106D7F249A9CF5  D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\flutter-apk\app-release.apk
+220D35AD96BB3CF617CB70B265AA49B62853F1BB3E29F50BA20266FB98CEF7EE  D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\bundle\release\app-release.aab
