@@ -37,7 +37,7 @@
 ├── .gitignore                     # BARU: pengaman secret di level root repository
 └── week13_ CI-CD dan Otomatisasi/ # root project Flutter Week 13
     ├── android/
-    │   └── gradle.properties      # DIUBAH: heap Gradle diturunkan agar tidak OOM
+    │   └── gradle.properties      # DIUBAH: heap Gradle diturunkan agar tidak kehabisan memori
     ├── lib/
     │   ├── in_memory_task_repository.dart
     │   ├── is_valid_task_title.dart
@@ -282,10 +282,11 @@ Bukti: [`07-build-apk-output.txt`](screenshots/07-build-apk-output.txt),
 [`10-artifact-info-output.txt`](screenshots/10-artifact-info-output.txt).
 
 **Kendala build AAB dan perbaikannya:** build APK berhasil, tetapi build AAB
-pertama gagal karena Gradle daemon mati dengan `OutOfMemoryError`
-(`insufficient memory`, native malloc gagal). Penyebabnya
-`android/gradle.properties` dari template memakai `-Xmx8G -XX:MaxMetaspaceSize=4G`
-pada mesin dengan RAM sekitar 7 GB. Nilai diubah menjadi
+pertama gagal karena Gradle daemon tiba-tiba berhenti
+(`Gradle build daemon disappeared unexpectedly`) dan log menyebut adanya
+`JVM crash log`. Konfigurasi awal `android/gradle.properties` meminta heap
+`-Xmx8G -XX:MaxMetaspaceSize=4G` pada mesin dengan RAM 7,7 GB, sehingga
+kemungkinan besar proses kehabisan memori. Nilai diubah menjadi
 `-Xmx3G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=512m`; setelah itu
 AAB berhasil dibangun. Log kegagalan asli tetap disimpan di
 [`08-build-appbundle-failed-output.txt`](screenshots/08-build-appbundle-failed-output.txt).
@@ -304,7 +305,7 @@ AAB berhasil dibangun. Log kegagalan asli tetap disimpan di
 
 ![Build APK release berhasil](screenshots/07-build-apk.png)
 
-![Build AAB gagal karena OOM](screenshots/08-build-appbundle-failed.png)
+![Build AAB gagal (Gradle daemon berhenti)](screenshots/08-build-appbundle-failed.png)
 
 ![Build AAB berhasil setelah perbaikan heap Gradle](screenshots/09-build-appbundle-fixed.png)
 
@@ -458,7 +459,7 @@ berikut dan simpan dengan nama yang sama seperti pada README.
 | `05-analyze-after-fix.png` | `screenshots/04-analyze-after-fix-output.txt` | `No issues found!` |
 | `06-test-coverage.png` | `screenshots/14-final-test-output.txt` | `All tests passed!` dengan `+19` |
 | `07-build-apk.png` | `screenshots/07-build-apk-output.txt` | `Built ... app-release.apk (45.7MB)` |
-| `08-build-appbundle-failed.png` | `screenshots/08-build-appbundle-failed-output.txt` | `insufficient memory`/`OutOfMemoryError`, `daemon disappeared`, `FAILURE` |
+| `08-build-appbundle-failed.png` | `screenshots/08-build-appbundle-failed-output.txt` | `Gradle build daemon disappeared unexpectedly`, `JVM crash log`, `FAILURE` |
 | `09-build-appbundle-fixed.png` | `screenshots/09-build-appbundle-after-fix-output.txt` | `Built ... app-release.aab (45.2MB)` |
 | `10-artifacts-local.png` | `screenshots/10-artifact-info-output.txt` | Path, ukuran byte/MB, dan SHA-256 APK/AAB |
 | `11-secret-audit.png` | `screenshots/11-secret-audit-output.txt` | Hasil audit file sensitif, daftar `google-services.json`, pola `.gitignore` |
@@ -516,7 +517,7 @@ tersebut, bukan untuk seluruh riwayat repository.
 | Temuan | Detail | Tindakan |
 |---|---|---|
 | Import package Week 12 terbawa | 37 issue analyzer karena test mengimpor `week12_pengujian_dan_jaminan_kualitas` | Import diganti ke `week13_ci_cd_dan_otomatisasi`; analyze bersih |
-| Build AAB gagal OOM | Gradle daemon mati, `OutOfMemoryError`, `-Xmx8G` pada RAM ~7 GB | Heap diturunkan ke `-Xmx3G`, metaspace `1G`; build berhasil |
+| Build AAB gagal (Gradle daemon berhenti) | Gradle daemon mati saat memakai `-Xmx8G` pada RAM 7,7 GB; log memuat `JVM crash log` | Heap diturunkan ke `-Xmx3G`, metaspace `1G`; build berhasil |
 | Android license `unknown` | `flutter doctor` melaporkan license belum dikonfirmasi | Build lokal tetap berhasil; jika CI/emulator gagal, terima license SDK |
 | GitHub Actions belum dijalankan | Belum ada push (sesuai aturan) | Bukti run disiapkan sebagai placeholder yang jelas |
 | Warning PowerShell | Stream stderr Gradle dibungkus sebagai `NativeCommandError` | Kosmetik; exit code tetap 0 dan artefak dihasilkan |
@@ -534,9 +535,10 @@ project Week 13, sehingga fungsi dan kelas tidak dikenali. Ini ditemukan sebelum
 merge dan diperbaiki di akar masalahnya (nama package pada import test), bukan
 dengan mematikan aturan analyzer. Format sudah bersih, dan 19 test lulus.
 
-Di luar pemeriksaan statis, build AAB juga menemukan masalah nyata berupa
-`OutOfMemoryError` akibat heap Gradle terlalu besar untuk mesin lokal. Ini
-menunjukkan bahwa pemeriksaan CI perlu mencakup build, bukan hanya test.
+Di luar pemeriksaan statis, build AAB juga menemukan masalah nyata berupa Gradle
+daemon yang berhenti saat konfigurasi heap `-Xmx8G` dipakai pada mesin dengan
+RAM terbatas. Ini menunjukkan bahwa pemeriksaan CI perlu mencakup build, bukan
+hanya test.
 
 Bagian hasil run GitHub (apakah step CI menemukan masalah tambahan di runner)
 **dilengkapi setelah push** pada bagian 6.

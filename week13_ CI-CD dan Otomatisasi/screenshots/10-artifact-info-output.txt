@@ -1,13 +1,1 @@
-== Artefak build lokal ==
-D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\flutter-apk\app-release.apk
-  bytes : 47937724
-  MB    : 45.72
-  waktu : 11/30/2026 1:24:50 PM
-D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\bundle\release\app-release.aab
-  bytes : 47438024
-  MB    : 45.24
-  waktu : 11/30/2026 1:17:51 PM
-
-== SHA256 ==
-91584B8EF305C3B9AA49C20875E21EC879495E41120EBC512D106D7F249A9CF5  D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\flutter-apk\app-release.apk
-220D35AD96BB3CF617CB70B265AA49B62853F1BB3E29F50BA20266FB98CEF7EE  D:\pemmob\244107020166-mobile-course\week13_ CI-CD dan Otomatisasi\build\app\outputs\bundle\release\app-release.aab
+㴽䄠瑲晥歡戠極摬氠歯污㴠ഽ䐊尺数浭扯㉜㐴〱〷〲㘱ⴶ潭楢敬挭畯獲履敷步㌱ 䥃䌭⁄慤⁮瑏浯瑡獩獡屩畢汩層灡屰畯灴瑵屳汦瑵整⵲灡屫灡⵰敲敬獡⹥灡൫ 戠瑹獥㨠㐠㤷㜳㈷ഴ 䴠⁂†㨠㐠⸵㈷਍†慷瑫⁵›ㄱ㌯⼰〲㘲ㄠ㈺㨴〵倠്䐊尺数浭扯㉜㐴〱〷〲㘱ⴶ潭楢敬挭畯獲履敷步㌱ 䥃䌭⁄慤⁮瑏浯瑡獩獡屩畢汩層灡屰畯灴瑵屳畢摮敬牜汥慥敳慜灰爭汥慥敳愮扡਍†祢整⁳›㜴㌴〸㐲਍†䉍††›㔴㈮ഴ 眠歡畴㨠ㄠ⼱〳㈯㈰‶㨱㜱㔺‱䵐਍਍㴽匠䅈㔲‶㴽਍ㄹ㠵䈴䔸㍆㔰㍃㥂䅁㤴㉃㠰㔷㉅䔱㡃㤷㤴䔵ㄴ㈱䔰䍂ㄵ䐲〱䐶䘷㐲䄹䌹㕆†㩄灜浥潭屢㐲ㄴ㜰㈰㄰㘶洭扯汩ⵥ潣牵敳睜敥ㅫ弳䌠ⵉ䑃搠湡传潴慭楴慳楳扜極摬慜灰潜瑵異獴晜畬瑴牥愭歰慜灰爭汥慥敳愮歰਍㈲䐰㔳䑁㘹䉂䌳㙆㜱䉃〷㉂㔶䅁㤴㙂㠲㌵ㅆ䉂䔳㤲㕆䈰㉁㈰㘶䉆㠹䕃㝆䕅†㩄灜浥潭屢㐲ㄴ㜰㈰㄰㘶洭扯汩ⵥ潣牵敳睜敥ㅫ弳䌠ⵉ䑃搠湡传潴慭楴慳楳扜極摬慜灰潜瑵異獴扜湵汤履敲敬獡履灡⵰敲敬獡⹥慡ൢ
