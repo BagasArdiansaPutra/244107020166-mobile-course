@@ -1,0 +1,8 @@
+# Secrets - jangan pernah commit ke repository
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
