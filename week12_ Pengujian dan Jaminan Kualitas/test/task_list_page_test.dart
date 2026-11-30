@@ -15,6 +15,22 @@ class _PendingTaskRepository implements TaskRepository {
   Future<List<String>> getTasks() => completer.future;
 }
 
+class _FailOnceTaskRepository implements TaskRepository {
+  _FailOnceTaskRepository({required this.tasks});
+
+  final List<String> tasks;
+  int callCount = 0;
+
+  @override
+  Future<List<String>> getTasks() async {
+    callCount++;
+    if (callCount == 1) {
+      throw Exception('gagal sementara');
+    }
+    return List<String>.of(tasks);
+  }
+}
+
 Widget _buildApp(TaskRepository repository) {
   return MaterialApp(home: TaskListPage(service: TaskService(repository)));
 }
@@ -111,6 +127,41 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('task-loading-indicator')), findsNothing);
     expect(find.byKey(const Key('task-empty-state')), findsOneWidget);
+  });
+
+  testWidgets('tombol Coba lagi memuat ulang setelah error', (tester) async {
+    // Arrange
+    final repository = _FailOnceTaskRepository(tasks: ['Tugas pulih']);
+    await tester.pumpWidget(_buildApp(repository));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('task-error-message')), findsOneWidget);
+
+    // Act
+    await tester.tap(find.text('Coba lagi'));
+    await tester.pumpAndSettle();
+
+    // Assert
+    expect(find.byKey(const Key('task-error-message')), findsNothing);
+    expect(find.text('Tugas pulih'), findsOneWidget);
+    expect(repository.callCount, 2);
+  });
+
+  testWidgets('aksi selesai pada keyboard menyimpan tugas', (tester) async {
+    // Arrange
+    await tester.pumpWidget(_buildApp(FakeTaskRepository()));
+    await tester.pumpAndSettle();
+
+    // Act
+    await tester.enterText(
+      find.byKey(const Key('task-title-field')),
+      'Tugas lewat keyboard',
+    );
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    await tester.pumpAndSettle();
+
+    // Assert
+    expect(find.text('Tugas lewat keyboard'), findsOneWidget);
+    expect(find.byType(ListTile), findsOneWidget);
   });
 
   testWidgets('menampilkan pesan error ketika gagal memuat data', (
