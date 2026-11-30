@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Nama | _(isi nama)_ |
-| NIM | _(isi NIM)_ |
-| Kelas | _(isi kelas)_ |
+| Nama | Bagas Ardiansa Putra |
+| NIM | 244107020166 |
+| Kelas | TI-3D |
 | Mata kuliah | Pemrograman Mobile |
 | Flutter | 3.47.2 (stable) / Dart 3.13.2 |
 | Nama package | `week12_pengujian_dan_jaminan_kualitas` |
