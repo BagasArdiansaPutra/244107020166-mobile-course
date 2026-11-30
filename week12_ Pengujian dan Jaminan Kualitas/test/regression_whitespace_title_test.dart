@@ -18,10 +18,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // Act
-    await tester.enterText(
-      find.byKey(const Key('task-title-field')),
-      '    ',
-    );
+    await tester.enterText(find.byKey(const Key('task-title-field')), '    ');
     await tester.tap(find.byKey(const Key('save-task-button')));
     await tester.pumpAndSettle();
 

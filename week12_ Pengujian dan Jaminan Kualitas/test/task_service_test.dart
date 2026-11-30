@@ -38,10 +38,7 @@ void main() {
       final service = TaskService(repository);
 
       // Act & Assert
-      await expectLater(
-        service.loadTasks(),
-        throwsA(isA<Exception>()),
-      );
+      await expectLater(service.loadTasks(), throwsA(isA<Exception>()));
       expect(repository.callCount, 1);
     });
   });
